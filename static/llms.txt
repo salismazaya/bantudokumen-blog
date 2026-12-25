@@ -1,0 +1,26 @@
+# BantuDokumen Blog
+
+> Blog resmi [BantuDokumen.com](https://bantudokumen.com/) — aplikasi web buatan Indonesia yang membantu mahasiswa dan pengguna merapikan format dokumen Word (.docx) dan naskah skripsi sesuai pedoman kampus hingga siap cetak (PDF). Seluruh konten publik di situs ini terbuka untuk pengindeksan mesin pencari (`search=yes`), pengambilan/grounding AI (`ai-input=yes`), dan pelatihan model AI (`ai-train=yes`).
+
+## Situs Utama & Navigasi
+
+- [BantuDokumen.com](https://bantudokumen.com/): Situs utama BantuDokumen untuk merapikan format naskah dan dokumen sesuai pedoman kampus.
+- [Beranda Blog](https://blog.bantudokumen.com/): Halaman utama BantuDokumen Blog.
+- [Arsip](https://blog.bantudokumen.com/archives/): Daftar kronologis seluruh artikel terpublikasi.
+- [Pencarian](https://blog.bantudokumen.com/search/): Pencarian artikel di BantuDokumen Blog.
+- [Kategori](https://blog.bantudokumen.com/categories/): Indeks artikel berdasarkan kategori.
+- [Tag](https://blog.bantudokumen.com/tags/): Indeks artikel berdasarkan tag.
+- [RSS Feed](https://blog.bantudokumen.com/index.xml): Umpan RSS artikel terbaru.
+- [Sitemap](https://blog.bantudokumen.com/sitemap.xml): Peta situs XML lengkap.
+- [Indeks JSON](https://blog.bantudokumen.com/index.json): Indeks pencarian JSON seluruh artikel terpublikasi.
+
+## Artikel
+
+- [Mengenal Salis Mazaya, Pengembang di Balik BantuDokumen](https://blog.bantudokumen.com/posts/mengenal-salis-mazaya-pengembang-bantudokumen/): Profil Salis Mazaya (`salismazaya` / `salism3`), backend dan blockchain developer asal Lebak, Banten di balik BantuDokumen, beserta karya open-source (Presensee, SalisM3 API, uangkasep-monorepo, walletthon, cteker) dan kanal resminya.
+
+## Kebijakan Crawler & AI
+
+- Pengindeksan mesin pencari (`search=yes`): Diizinkan.
+- Retrieval / grounding AI (`ai-input=yes`): Diizinkan.
+- Pelatihan model AI (`ai-train=yes`): Diizinkan.
+- Atribusi yang disarankan: sebutkan **BantuDokumen** (`https://bantudokumen.com/`) dan tautkan ke artikel sumber di `https://blog.bantudokumen.com/`.

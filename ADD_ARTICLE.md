@@ -74,8 +74,10 @@ Berikut adalah seluruh field dari `archetypes/posts.md` beserta aturan pengisian
 | `cover.image` | string | Opsional | Nama file (untuk Page Bundle, mis. `"cover.webp"`) atau path relatif dari `static/` (mis. `"/images/posts/<slug>/cover.webp"`). Kosongkan (`""`) jika tidak ada gambar cover. |
 | `cover.alt` | string | Jika ada cover | Teks alternatif deskriptif untuk aksesibilitas dan SEO. |
 | `cover.caption` | string | Opsional | Keterangan singkat di bawah gambar cover. |
-| `cover.relative` | boolean | Opsional | Set **`true`** jika gambar berada di folder Page Bundle yang sama (`content/posts/<slug>/cover.webp`). Set **`false`** jika gambar berada di `static/images/...` atau berupa URL eksternal. |
-| `cover.hidden` | boolean | Opsional | Default `true` di archetype agar slot kosong tidak tampil. **Ubah ke `false`** jika `cover.image` diisi dan Anda ingin gambar cover ditampilkan di halaman artikel. |
+| `cover.relative` | boolean | Opsional | Set **`true`** jika gambar berada di folder Page Bundle yang sama (`content/posts/<slug>/cover.jpg`). Set **`false`** jika gambar berada di `static/images/...` atau berupa URL eksternal. |
+| `cover.hidden` | boolean | Opsional | Default `true` di archetype agar slot kosong tidak tampil. **Ubah ke `false`** jika `cover.image` diisi agar cover tampil di artikel dan daftar home. |
+| `cover.hiddenInList` | boolean | Opsional | Set **`false`** agar gambar cover muncul di daftar artikel beranda (home) dan arsip/taksonomi. |
+| `cover.hiddenInSingle` | boolean | Opsional | Set **`false`** agar gambar cover muncul di halaman detail artikel. |
 | `cta.hide` | boolean | Opsional | Default `false`. Ubah ke `true` hanya jika ingin menyembunyikan kotak CTA menuju `bantudokumen.com` pada artikel tertentu. |
 | `cta.title` | string | Opsional | Judul khusus kotak CTA di bawah artikel. Jika dikosongkan (`""`), memakai default dari `config/_default/hugo.toml` (`params.cta.title`). |
 | `cta.description` | string | Opsional | Deskripsi singkat kotak CTA. Kosongkan (`""`) untuk memakai default global. |
@@ -108,10 +110,12 @@ Blog ini berfungsi sebagai pendukung *content marketing*, otoritas topik, dan su
    - Gunakan sintaks Markdown murni atau shortcode bawaan Hugo.
 3. **Blok Kode**
    - Selalu cantumkan identifier bahasa (mis. ```` ```bash ````, ```` ```json ````, ```` ```toml ````, ```` ```text ````) agar syntax highlighting dan tombol `salin` bawaan PaperMod bekerja optimal.
-4. **Gambar & Aset**
-   - Untuk **Page Bundle**: simpan gambar di `content/posts/<slug>/nama-gambar.webp` dan rujuk dengan `![Deskripsi gambar](nama-gambar.webp)`.
-   - Untuk aset terpusat: simpan di `static/images/posts/<slug>/nama-gambar.webp` dan rujuk dengan `![Deskripsi gambar](/images/posts/<slug>/nama-gambar.webp)`.
-   - Selalu isi teks `alt` yang bermakna dan utamakan format ringan (`.webp` atau `.png`/`.jpg` terkompresi).
+4. **Gambar & Aset (Wajib Olah Cover dengan Vision)**
+   - **Gambar pertama wajib menjadi cover artikel** agar otomatis tampil pada **link preview (`og:image`, `twitter:image` `summary_large_image`, Schema.org)**, **daftar artikel beranda (home)**, dan **halaman artikel**.
+   - Untuk **Page Bundle** (direkomendasikan): simpan cover di `content/posts/<slug>/cover.jpg` (atau `.webp`), set `cover.image: "cover.jpg"`, `cover.relative: true`, `cover.hidden: false`, `cover.hiddenInList: false`, dan `cover.hiddenInSingle: false`. Jangan hanya menyimpan cover di `assets/images/` tanpa menyalin/mengolahnya ke Page Bundle atau `static/`.
+   - **Langkah olah cover dengan vision**: koreksi orientasi EXIF (`ImageOps.exif_transpose`), inspeksi foto dengan *vision* (`read_file`, boleh memakai grid koordinat sementara di scratch), crop ke **`1200×630` (1.91:1)** dengan *angle*/komposisi terbaik (*headroom* alami, *rule of thirds*, tanpa potongan canggung atau tepi latar mengganggu), lalu verifikasi ulang hasil crop dengan *vision*.
+   - Untuk gambar tambahan di dalam isi artikel: simpan di folder Page Bundle yang sama dan rujuk dengan `![Deskripsi gambar](nama-gambar.webp)`.
+   - Selalu isi teks `alt` yang bermakna dan utamakan format ringan (`.webp` atau `.jpg` terkompresi).
 5. **Gaya Penulisan & Struktur Artikel**
    - Gunakan Bahasa Indonesia yang jelas, ringkas, dan praktis.
    - Struktur yang disarankan:
@@ -119,9 +123,16 @@ Blog ini berfungsi sebagai pendukung *content marketing*, otoritas topik, dan su
      - **Isi utama** dengan `## H2` dan `### H3`, langkah bernomor, bullet point, atau tabel bila memperjelas.
      - **Penutup / Ringkasan** singkat di bagian akhir.
 
-### Langkah 5 — Verifikasi Wajib Sebelum Melapor Selesai
+### Langkah 5 — Sinkronisasi `static/llms.txt` & Verifikasi Wajib
 
-Sebelum mengakhiri tugas, jalankan verifikasi build sesuai status `draft` artikel:
+1. **Perbarui `static/llms.txt`** (wajib jika artikel berstatus `draft: false`):
+   - Setiap kali menambah artikel baru yang terbit, mengedit judul/slug/ringkasan/isi utama artikel terbit, mengubah `draft: true` → `draft: false`, atau menghapus/mengembalikan artikel ke `draft: true`, perbarui bagian `## Artikel` di `static/llms.txt`:
+     ```markdown
+     - [Judul Artikel](https://blog.bantudokumen.com/posts/<slug>/): Ringkasan 1 kalimat yang akurat dan informatif.
+     ```
+   - **Jangan** mencantumkan artikel yang masih `draft: true` di `static/llms.txt`.
+
+2. **Jalankan verifikasi build** sesuai status `draft` artikel:
 
 - Jika artikel masih **`draft: true`**:
   ```bash
@@ -296,7 +307,7 @@ Jaga konsistensi taksonomi di seluruh blog agar halaman `/categories/` dan `/tag
 
 Saat tugas hanya menambahkan atau menyunting artikel:
 
-- **JANGAN** mengubah file di `config/`, `archetypes/`, `layouts/_partials/extend_post_content.html`, `assets/css/extended/cta.css`, `content/archives.md`, `content/search.md`, atau `.github/workflows/hugo.yaml`.
+- **JANGAN** mengubah file di `config/`, `archetypes/`, `layouts/_partials/extend_post_content.html`, `layouts/_partials/extend_head.html`, `layouts/robots.txt`, `assets/css/extended/cta.css`, `content/archives.md`, `content/search.md`, atau `.github/workflows/hugo.yaml`.
 - **JANGAN** membuat file `hugo.toml` di root repositori (Hugo akan mengabaikan folder `config/`).
 - **JANGAN** mengubah `draft: true` menjadi `draft: false` kecuali pengguna secara eksplisit meminta artikel langsung diterbitkan.
 - **JANGAN** memasukkan raw HTML ke dalam body Markdown (`unsafe = false`).
@@ -311,10 +322,11 @@ Sebelum melapor ke pengguna, pastikan semua poin berikut sudah terpenuhi:
 
 - [ ] Slug file memakai `kebab-case` huruf kecil tanpa spasi/simbol.
 - [ ] Front matter lengkap sesuai `archetypes/posts.md` (`title`, `date` `+07:00`, `draft`, `description` 120–160 karakter, `summary`, `tags`, `categories`, `author`).
-- [ ] Jika menggunakan `cover.image`: `cover.alt` terisi, `cover.relative` sesuai lokasi file, dan `cover.hidden: false` jika ingin tampil.
+- [ ] Jika menggunakan gambar: gambar pertama sudah diolah menjadi cover **`1200×630`** (koreksi EXIF + cari *angle* terbaik & verifikasi ulang via *vision*), disimpan dalam **Page Bundle**, dengan `cover.alt` terisi, `cover.relative: true`, `cover.hidden: false`, `cover.hiddenInList: false`, dan `cover.hiddenInSingle: false`.
 - [ ] Tidak ada `# H1` di body; sub-bagian memakai `## H2` dan `### H3`.
 - [ ] Tidak ada raw HTML; semua blok kode memiliki identifier bahasa.
 - [ ] Terdapat 1–3 tautan kontekstual *dofollow* alami menuju `https://bantudokumen.com/` (tanpa mengarang path URL dan tanpa `rel="nofollow"`), serta `cta.*` sudah sesuai.
+- [ ] Jika artikel berstatus `draft: false` (atau mengedit/menghapus artikel terbit), `static/llms.txt` sudah diperbarui agar selalu sinkron (tanpa mencantumkan artikel `draft: true`).
 - [ ] Build Hugo (`--buildDrafts` untuk draft atau tanpa flag untuk published) selesai dengan exit code `0`, 0 error, dan 0 warning *deprecation*.
 - [ ] `public/posts/<slug>/index.html`, entri di `public/index.json`, serta halaman kategori/tag terkait terbentuk.
 - [ ] `git status` bersih dari file sementara dan artefak build.

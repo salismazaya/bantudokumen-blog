@@ -14,11 +14,13 @@ ShowBreadCrumbs: true
 ShowPostNavLinks: true
 canonicalURL: ""
 cover:
-  image: ""
-  alt: ""
-  caption: ""
-  relative: false
-  hidden: true
+  image: "cover.jpg"
+  alt: "Salis Mazaya, pengembang di balik BantuDokumen"
+  caption: "Salis Mazaya, pengembang di balik BantuDokumen."
+  relative: true
+  hidden: false
+  hiddenInList: false
+  hiddenInSingle: false
 cta:
   hide: false
   title: "Rapikan Format Dokumen & Skripsi Lebih Cepat di BantuDokumen"
