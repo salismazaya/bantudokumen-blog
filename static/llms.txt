@@ -16,6 +16,7 @@
 
 ## Artikel
 
+- [Cara Memperbaiki DOCX yang Berantakan](https://blog.bantudokumen.com/posts/cara-memperbaiki-docx-berantakan/): Panduan santai merapikan DOCX berantakan lewat fitur Perbaiki Dokumen di BantuDokumen, dari upload file Word dan pedoman kampus sampai unduh PDF rapi.
 - [Cara Buat Makalah dengan Cepat](https://blog.bantudokumen.com/posts/cara-buat-makalah-dengan-cepat/): Panduan santai bikin makalah di BantuDokumen, dari daftar akun, upload pedoman kampus, dan impor Word sampai PDF siap dicetak.
 - [Mengenal Salis Mazaya, Pengembang di Balik BantuDokumen](https://blog.bantudokumen.com/posts/mengenal-salis-mazaya-pengembang-bantudokumen/): Profil Salis Mazaya (`salismazaya` / `salism3`), backend dan blockchain developer asal Lebak, Banten di balik BantuDokumen, beserta karya open-source (Presensee, SalisM3 API, uangkasep-monorepo, walletthon, cteker) dan kanal resminya.
 
