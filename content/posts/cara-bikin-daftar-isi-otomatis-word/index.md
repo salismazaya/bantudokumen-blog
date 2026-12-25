@@ -2,8 +2,8 @@
 title: 'Cara Bikin Daftar Isi Otomatis di Word'
 date: 2026-12-26T04:55:00+07:00
 draft: false
-description: "Panduan santai bikin daftar isi otomatis di Word dari heading, atur level, sampai update nomor halaman tiap kali naskah berubah."
-summary: "Langkah bikin daftar isi otomatis di Word, atur level heading, dan update nomor halaman tanpa ngetik manual."
+description: "Panduan santai bikin daftar isi otomatis di Word dari heading, atur level dan tab leader, update nomor halaman, sampai ekspor jadi PDF rapi."
+summary: "Langkah bikin daftar isi otomatis di Word, atur level heading, update nomor halaman, lalu ekspor jadi PDF."
 tags: ["word", "daftar-isi", "docx", "panduan", "bantudokumen"]
 categories: ["Panduan"]
 author: "BantuDokumen"
@@ -49,7 +49,7 @@ Cara cepatnya: blok teks yang mau dijadikan judul, lalu pilih style-nya di galer
 
 Biar kebayang, ini contoh halaman BAB I yang bab dan subbabnya udah pakai style **Heading 1** dan **Heading 2**. Teksnya kelihatan biasa aja, tapi style di belakangnya yang bikin entri ini nanti keambil otomatis ke daftar isi.
 
-![Halaman BAB I dengan judul bab dan subbab yang sudah pakai style Heading 1 dan Heading 2](contoh-heading-bab.webp)
+![Halaman BAB I dengan judul bab dan subbab yang sudah pakai style Heading 1 dan Heading 2 dan nomor halaman 1](contoh-heading-bab.webp)
 
 ### Atur Font Heading Sesuai Pedoman
 
@@ -97,7 +97,23 @@ Ini bagian yang paling sering dilupain. Habis nambah atau ngehapus isi, nomor ha
 
 Jangan pernah ngetik ulang nomor halaman di daftar isi secara manual. Begitu kamu update lagi, ketikan manualnya bakal ketimpa. Kalau ada nomor yang salah, perbaiki di naskah atau bagian section-nya, bukan di daftar isi.
 
-## 5. Masalah yang Sering Muncul
+## 5. Ekspor Jadi PDF dari Word
+
+Daftar isi udah beres dan nomor halaman udah bener. Saatnya jadiin PDF biar tampilannya nggak berubah waktu dikirim ke dosen atau dicetak.
+
+1. Buka **File** > **Save As** (bisa juga **File** > **Export** > **Create PDF/XPS**).
+2. Di kolom **Save as type**, pilih **PDF (*.pdf)**.
+3. Klik **Options**, centang **Create bookmarks using: Headings** biar tiap bab dan subbab jadi bookmark di PDF. Pilih **Best for printing** kalau PDF-nya mau dicetak.
+4. Klik **Publish** (atau **Save**).
+5. Buka file PDF-nya dan cek ulang: nomor halaman di daftar isi harus cocok dengan halaman aslinya, dan entri daftar isi bisa diklik buat loncat ke bab yang benar.
+
+Kalau kamu pakai LibreOffice, jalurnya **File** > **Export As** > **Export as PDF**. Centang **Export bookmarks** di tab General supaya heading ikut jadi bookmark.
+
+Hasil PDF-nya kira-kira kayak gini, nomor halaman ikut kebawa dan daftar isi tetap nyambung:
+
+![Contoh halaman PDF hasil ekspor dengan nomor halaman 2 dan heading yang rapi](contoh-hasil-pdf.webp)
+
+## 6. Masalah yang Sering Muncul
 
 ### Entri Bab Nggak Muncul di Daftar Isi
 
@@ -123,13 +139,23 @@ Alurnya dari nol sampai PDF jadi gini.
 
 ### 1. Masuk dan Buat Dokumen
 
-Buka [bantudokumen.com](https://bantudokumen.com/), masuk lewat tab **Masuk** di halaman login:
+Buka [bantudokumen.com](https://bantudokumen.com/), lalu masuk lewat tombol **Masuk** di kanan atas. Di halaman login ada tab **Masuk** dan **Buat akun**:
 
 ![Halaman masuk BantuDokumen dengan tab Masuk dan Buat akun](halaman-masuk-bantudokumen.webp)
 
-Setelah masuk dashboard, klik **Dokumen baru** di kanan atas. Isi **Judul dokumen**, pilih **Sudah** kalau kamu udah punya file naskah, lalu unggah file `.docx`-nya dan klik **Buat dan buka dokumen**:
+Di dashboard, klik **Dokumen baru** di kanan atas, lalu:
 
-![Dialog Dokumen baru di BantuDokumen dengan judul dan unggah file DOCX](upload-dokumen-workspace.webp)
+1. Isi **Judul dokumen**, misalnya "Makalah Pengaruh Media Sosial".
+2. Di bagian **Anda ingin membuat apa?**, pilih **Makalah** (ada juga **Perbaiki Dokumen** kalau Word-nya udah jadi, plus **Skripsi**, **Jurnal**, dan **Lainnya**).
+3. Klik **Lanjut**.
+
+Kalau punya pedoman kampus, pilih **Ya** dan unggah file PDF atau DOCX-nya di kolom **Unggah pedoman PDF atau DOCX**, lalu klik **Lanjut**:
+
+![Unggah pedoman kampus versi PDF di BantuDokumen](upload-pedoman-kampus.webp)
+
+Di langkah terakhir, pilih **Sudah** kalau kamu udah punya naskah `.docx` (atau **Belum** kalau mau mulai dari halaman kosong), unggah filenya, lalu klik **Buat dan buka dokumen**:
+
+![Unggah naskah DOCX di dialog Dokumen baru BantuDokumen](upload-dokumen-workspace.webp)
 
 ### 2. Minta Asisten Merapikan dan Konversi ke PDF
 
@@ -153,4 +179,4 @@ BantuDokumen cuma bantu nyusun layout `.docx` biar sesuai pedoman, misalnya marg
 
 ## Penutup
 
-Daftar isi otomatis di Word cuma butuh tiga hal: heading yang rapi, template yang dipasang lewat References, dan update tabel tiap kali naskah berubah. Sisanya, biar Word yang ngitung nomornya.
+Daftar isi otomatis di Word cuma butuh tiga hal: heading yang rapi, template yang dipasang lewat References, dan update tabel tiap kali naskah berubah. Terakhir, ekspor jadi PDF dan cek ulang nomor halamannya sekali lagi. Sisanya, biar Word yang ngitung nomornya.
