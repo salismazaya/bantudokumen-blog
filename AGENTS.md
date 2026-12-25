@@ -44,8 +44,9 @@ Repositori ini adalah **BantuDokumen Blog** (`https://blog.bantudokumen.com/`), 
      1. Koreksi orientasi EXIF terlebih dahulu (`ImageOps.exif_transpose`) agar foto kamera tidak miring/terbalik.
      2. Inspeksi foto secara visual menggunakan **vision** (`read_file` pada gambar, bila perlu dengan bantuan grid koordinat sementara di scratch) untuk mengidentifikasi subjek utama (wajah, mata, arah pandangan, atau objek fokus) dan elemen latar yang mengganggu.
      3. Crop ke rasio standar cover & link preview **`1200×630` (1.91:1)** dengan *angle* dan komposisi terbaik: jaga *headroom* alami, letakkan mata/subjek di dekat garis *rule of thirds*, hindari memotong wajah/tangan secara canggung, dan bersihkan tepi latar yang mengganggu.
-     4. **Verifikasi ulang hasil crop secara visual dengan vision** (`read_file` pada `cover.jpg`) sebelum menyelesaikan tugas; perbaiki crop jika sudut atau proporsinya belum optimal.
-     5. Pastikan build produksi menampilkan `<figure class="entry-cover">` di halaman beranda (`public/index.html`), halaman artikel, serta `og:image` & `twitter:image` (`summary_large_image`) mengarah ke file cover yang benar-benar ada di `public/`.
+     4. Simpan sebagai **Baseline JPEG (`progressive=False`, ukuran < 300 KB)** agar kompatibel dengan crawler preview WhatsApp dan Meta (hindari *progressive JPEG*).
+     5. **Verifikasi ulang hasil crop secara visual dengan vision** (`read_file` pada `cover.jpg`) sebelum menyelesaikan tugas; perbaiki crop jika sudut atau proporsinya belum optimal.
+     6. Pastikan build produksi menampilkan `<figure class="entry-cover">` di halaman beranda (`public/index.html`), halaman artikel, serta `og:image`, `og:image:secure_url`, `og:image:type`, `og:image:width`, `og:image:height`, `og:image:alt`, & `twitter:image` (`summary_large_image`) mengarah ke file cover yang benar-benar ada di `public/`.
 
 ## Verifikasi Wajib
 
