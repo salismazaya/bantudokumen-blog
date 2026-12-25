@@ -163,13 +163,13 @@ Kamu bakal dibawa ke workspace dengan **Asisten naskah** di kiri dan **Pratinjau
 
 Asisten ngerjain layout-nya, termasuk daftar isi otomatis dan penomoran halaman, terus hasilnya langsung tampil di pratinjau PDF di kanan. Kamu bisa lihat tiap halamannya sebelum diunduh:
 
-![Workspace BantuDokumen dengan asisten naskah di kiri dan pratinjau PDF di kanan](workspace-hasil-rapi.webp)
+![Workspace BantuDokumen: Asisten naskah di kiri dan pratinjau PDF hasil yang sudah rapi di kanan](workspace-hasil-rapi.webp)
 
 ### 3. Unduh PDF-nya
 
 Kalau pratinjaunya udah cocok, klik **Unduh PDF** di kanan atas. Akan muncul notifikasi **Dokumen PDF berhasil diekspor.**, dan file PDF-nya siap dikumpulin atau dicetak. Kalau masih mau diutak-atik di Word, ada juga tombol **Unduh DOCX**:
 
-![Tombol Unduh PDF di workspace BantuDokumen dengan notifikasi berhasil ekspor](unduh-pdf-bantudokumen.webp)
+![Notifikasi Dokumen PDF berhasil diekspor di workspace BantuDokumen](unduh-pdf-bantudokumen.webp)
 
 Satu hal yang perlu diingat: pastikan semua judul bab dan subbab di naskahmu udah pakai style Heading sebelum diunggah. Daftar isi otomatis yang disusun BantuDokumen tetap ngambil datanya dari heading yang benar, sama seperti di Word.
 
