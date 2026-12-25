@@ -47,6 +47,10 @@ Word cuma bisa nyusun daftar isi dari teks yang pakai style Heading, bukan dari 
 
 Cara cepatnya: blok teks yang mau dijadikan judul, lalu pilih style-nya di galeri **Styles** pada tab **Home**.
 
+Biar kebayang, ini contoh halaman BAB I yang bab dan subbabnya udah pakai style **Heading 1** dan **Heading 2**. Teksnya kelihatan biasa aja, tapi style di belakangnya yang bikin entri ini nanti keambil otomatis ke daftar isi.
+
+![Halaman BAB I dengan judul bab dan subbab yang sudah pakai style Heading 1 dan Heading 2](contoh-heading-bab.webp)
+
 ### Atur Font Heading Sesuai Pedoman
 
 Kalau pedoman kampus minta Times New Roman 12 pt, kapital, dan bold buat judul bab, jangan diatur satu-satu di tiap bab. Klik kanan **Heading 1** di galeri Styles, pilih **Modify**, lalu atur font, ukuran, dan formatnya di situ. Semua paragraf yang pakai style itu ikut berubah sekaligus, termasuk entri di daftar isi.
@@ -61,7 +65,9 @@ Taruh kursor di halaman tempat daftar isi mau ditaruh, biasanya setelah kata pen
 2. Klik **Table of Contents**.
 3. Pilih salah satu template **Automatic Table**.
 
-Word bakal ngebuat kotak daftar isi lengkap dengan judul dan nomor halaman dari semua heading yang ada di naskah.
+Word bakal ngebuat kotak daftar isi lengkap dengan judul dan nomor halaman dari semua heading yang ada di naskah. Hasilnya kira-kira kayak gini, entri bab dan subbab rapi dengan titik-titik dan nomor halaman:
+
+![Contoh daftar isi otomatis di Word dengan garis titik-titik dan nomor halaman](contoh-daftar-isi-otomatis.webp)
 
 ### Ganti Judul "Contents" Jadi "DAFTAR ISI"
 
@@ -105,9 +111,21 @@ Biasanya karena seluruh naskah masih satu section dengan penomoran yang sama. Bu
 
 Word butuh caption di tiap tabel atau gambar. Blok tabelnya, buka **References** > **Insert Caption**, lalu isi keterangannya. Setelah semua tabel pakai caption, kamu bisa bikin daftar tabel lewat **Insert Table of Figures** dan pilih label **Table**.
 
+Contoh tabel yang sudah dikasih caption di bawahnya. Caption inilah yang nanti dibaca Word buat nyusun daftar tabel:
+
+![Contoh tabel dengan caption Tabel 2.1 di bawahnya](contoh-caption-tabel.webp)
+
 ## Kalau Naskahnya Panjang dan Pedomannya Detail
 
 Ngerjain heading, margin, spasi, dan penomoran bab satu per satu di Word memang bisa, tapi makan waktu kalau naskahnya udah puluhan halaman. [BantuDokumen](https://bantudokumen.com/) bisa bantu nyusun layout `.docx` sesuai pedoman kampus yang kamu unggah, dari margin, font, spasi, sampai penomoran. Alurnya lengkapnya ada di artikel [Cara Buat Makalah dengan Cepat](/posts/cara-buat-makalah-dengan-cepat/).
+
+Buka [bantudokumen.com](https://bantudokumen.com/) dulu, lalu masuk lewat tombol **Masuk** di kanan atas:
+
+![Halaman utama BantuDokumen dengan tombol Masuk di kanan atas](website-bantudokumen.webp)
+
+Di halaman masuk ada tab **Masuk** dan **Buat akun**. Isi Nama Pengguna dan Kata Sandi, lalu kamu langsung masuk ke dashboard dokumen:
+
+![Halaman masuk BantuDokumen dengan tab Masuk dan Buat akun](halaman-masuk-bantudokumen.webp)
 
 ## Catatan Etika dan Batasan
 
