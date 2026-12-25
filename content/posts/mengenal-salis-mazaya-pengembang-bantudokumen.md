@@ -1,7 +1,7 @@
 ---
 title: 'Mengenal Salis Mazaya, Pengembang di Balik BantuDokumen'
 date: 2026-12-25T17:18:59+07:00
-draft: true
+draft: false
 description: "Profil Salis Mazaya, backend dan blockchain developer asal Indonesia yang mengembangkan BantuDokumen untuk membantu merapikan format dokumen dan skripsi kampus."
 summary: "Mengenal lebih dekat Salis Mazaya, pengembang asal Lebak di balik BantuDokumen, beserta latar belakang teknologi, karya open-source, dan kanal resminya."
 tags: ["salis-mazaya", "bantudokumen", "pengembang", "skripsi", "profil"]
