@@ -119,13 +119,33 @@ Contoh tabel yang sudah dikasih caption di bawahnya. Caption inilah yang nanti d
 
 Ngerjain heading, margin, spasi, dan penomoran bab satu per satu di Word memang bisa, tapi makan waktu kalau naskahnya udah puluhan halaman. [BantuDokumen](https://bantudokumen.com/) bisa bantu nyusun layout `.docx` sesuai pedoman kampus yang kamu unggah, dari margin, font, spasi, sampai penomoran. Alurnya lengkapnya ada di artikel [Cara Buat Makalah dengan Cepat](/posts/cara-buat-makalah-dengan-cepat/).
 
-Buka [bantudokumen.com](https://bantudokumen.com/) dulu, lalu masuk lewat tombol **Masuk** di kanan atas:
+Alurnya dari nol sampai PDF jadi gini.
 
-![Halaman utama BantuDokumen dengan tombol Masuk di kanan atas](website-bantudokumen.webp)
+### 1. Masuk dan Buat Dokumen
 
-Di halaman masuk ada tab **Masuk** dan **Buat akun**. Isi Nama Pengguna dan Kata Sandi, lalu kamu langsung masuk ke dashboard dokumen:
+Buka [bantudokumen.com](https://bantudokumen.com/), masuk lewat tab **Masuk** di halaman login:
 
 ![Halaman masuk BantuDokumen dengan tab Masuk dan Buat akun](halaman-masuk-bantudokumen.webp)
+
+Setelah masuk dashboard, klik **Dokumen baru** di kanan atas. Isi **Judul dokumen**, pilih **Sudah** kalau kamu udah punya file naskah, lalu unggah file `.docx`-nya dan klik **Buat dan buka dokumen**:
+
+![Dialog Dokumen baru di BantuDokumen dengan judul dan unggah file DOCX](upload-dokumen-workspace.webp)
+
+### 2. Minta Asisten Merapikan dan Konversi ke PDF
+
+Kamu bakal dibawa ke workspace dengan **Asisten naskah** di kiri dan **Pratinjau dokumen** di kanan. Tulis perintahnya di kolom **Pesan untuk asisten**, misalnya: "rapikan tata letak makalah ini biar sesuai pedoman kampus yang sudah saya unggah. Font, margin, spasi, dan penomoran tolong diseragamkan, lalu siapkan PDF-nya."
+
+Asisten ngerjain layout-nya, termasuk daftar isi otomatis dan penomoran halaman, terus hasilnya langsung tampil di pratinjau PDF di kanan. Kamu bisa lihat tiap halamannya sebelum diunduh:
+
+![Workspace BantuDokumen dengan asisten naskah di kiri dan pratinjau PDF di kanan](workspace-hasil-rapi.webp)
+
+### 3. Unduh PDF-nya
+
+Kalau pratinjaunya udah cocok, klik **Unduh PDF** di kanan atas. Akan muncul notifikasi **Dokumen PDF berhasil diekspor.**, dan file PDF-nya siap dikumpulin atau dicetak. Kalau masih mau diutak-atik di Word, ada juga tombol **Unduh DOCX**:
+
+![Tombol Unduh PDF di workspace BantuDokumen dengan notifikasi berhasil ekspor](unduh-pdf-bantudokumen.webp)
+
+Satu hal yang perlu diingat: pastikan semua judul bab dan subbab di naskahmu udah pakai style Heading sebelum diunggah. Daftar isi otomatis yang disusun BantuDokumen tetap ngambil datanya dari heading yang benar, sama seperti di Word.
 
 ## Catatan Etika dan Batasan
 
