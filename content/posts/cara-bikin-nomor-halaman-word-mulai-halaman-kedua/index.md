@@ -60,6 +60,22 @@ Cara ini nggak instan, tapi kamu jadi paham kenapa nomornya berubah. Simpan sali
 
 Taruh kursor di awal halaman yang mau jadi pembatas, misalnya awal halaman kata pengantar atau awal BAB I. Lalu buka tab **Layout**, klik **Breaks**, pilih **Next Page**. Halaman itu sekarang pindah ke section baru, dan kamu bisa atur footer-nya sendiri.
 
+Biar kebayang hasilnya, ini contoh file makalah yang sama sekali belum dipisah section-nya: font-nya campur aduk, warna teks nggak konsisten, dan nomor halaman nggak ngerti mulainya dari mana.
+
+![Contoh DOCX makalah yang berantakan: font dan warna teks campur, layout belum sesuai pedoman](contoh-docx-berantakan.webp)
+
+Setelah section-nya dipisah dan footer-nya diatur per bagian, hasilnya bisa kayak gini. Halaman judul bersih tanpa nomor:
+
+![Halaman judul makalah tanpa nomor halaman setelah section dipisah](docx-halaman-judul-tanpa-nomor.webp)
+
+Halaman kata pengantar pakai nomor romawi kecil yang mulai dari i:
+
+![Halaman kata pengantar dengan nomor halaman romawi i di bagian bawah](docx-pengantar-romawi.webp)
+
+Terus halaman BAB I mulai dihitung ulang pakai angka arab dari 1:
+
+![Halaman BAB I dengan nomor halaman angka arab 1 di bagian bawah](docx-bab-satu-angka-arab.webp)
+
 ### 2. Matikan Hubungan Footer dengan Section Sebelumnya
 
 Klik dua kali area footer di section baru. Di tab **Header & Footer**, matikan tombol **Link to Previous** biar perubahan nomor di sini nggak nurun ke section lain. Setiap section diatur sendiri-sendiri.
@@ -92,6 +108,14 @@ Kalau cuma butuh hasil rapi tanpa mau ngurus section break satu per satu, kamu b
 3. Kalau punya pedoman kampus, unggah juga lewat ikon klip kertas di kolom pesan.
 4. Tulis instruksi, misalnya "rapikan halaman pembuka dan penomoran, cover tanpa nomor, pengantar pakai romawi, bab isi pakai angka arab mulai 1".
 5. Tunggu prosesnya selesai, cek pratinjau PDF-nya, lalu unduh PDF atau DOCX.
+
+Biar nggak bingung nyari tombolnya, ini tampilan awal BantuDokumen. Buka [bantudokumen.com](https://bantudokumen.com/), lalu masuk ke akunmu lewat tombol **Masuk** di kanan atas.
+
+![Halaman utama BantuDokumen dengan tombol Masuk di kanan atas](website-bantudokumen.webp)
+
+Halaman masuknya punya tab **Masuk** dan **Buat akun**. Kalau belum punya akun, pilih **Buat akun** dulu; kalau sudah, tinggal isi Nama Pengguna dan Kata Sandi.
+
+![Halaman masuk BantuDokumen dengan tab Masuk dan Buat akun](halaman-masuk-bantudokumen.webp)
 
 Di workspace ada juga contoh instruksi **Rapikan halaman pembuka & penomoran** yang langsung ngurus pemisahan cover, halaman romawi, dan angka arab. Buat yang belum pernah pakai fitur ini, langkah lengkapnya ada di artikel [Cara Memperbaiki DOCX yang Berantakan](/posts/cara-memperbaiki-docx-berantakan/). Kalau kamu mulai dari file kosong dan mau alur dari awal, baca [Cara Buat Makalah dengan Cepat](/posts/cara-buat-makalah-dengan-cepat/).
 
