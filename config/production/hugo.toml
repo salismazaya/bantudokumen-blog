@@ -1,0 +1,4 @@
+baseURL = 'https://blog.bantudokumen.com/'
+
+[params]
+  env = 'production'

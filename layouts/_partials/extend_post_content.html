@@ -1,0 +1,13 @@
+{{- if and (eq .Section "posts") (not (.Params.cta.hide | default false)) -}}
+{{- $title := .Params.cta.title | default site.Params.cta.title -}}
+{{- $desc := .Params.cta.description | default site.Params.cta.description -}}
+{{- $btn := .Params.cta.buttonText | default site.Params.cta.buttonText -}}
+{{- $url := .Params.cta.url | default site.Params.cta.url -}}
+{{- if and $url $btn -}}
+<aside class="post-cta" aria-label="BantuDokumen">
+  {{- with $title }}<p class="post-cta-title">{{ . }}</p>{{ end }}
+  {{- with $desc }}<p class="post-cta-desc">{{ . }}</p>{{ end }}
+  <a class="post-cta-button" href="{{ $url }}" rel="noopener">{{ $btn }} &rarr;</a>
+</aside>
+{{- end -}}
+{{- end -}}

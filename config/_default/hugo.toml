@@ -1,0 +1,130 @@
+locale = 'id-ID'
+defaultContentLanguage = 'id'
+title = 'BantuDokumen Blog'
+copyright = '© [BantuDokumen.com](https://bantudokumen.com/)'
+enableRobotsTXT = true
+enableEmoji = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[pagination]
+  pagerSize = 10
+
+[minify]
+  disableXML = true
+  minifyOutput = true
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+[module]
+  [[module.imports]]
+    path = 'github.com/adityatelange/hugo-PaperMod'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+    ordered = false
+
+[params]
+  title = 'BantuDokumen Blog'
+  description = 'Blog resmi BantuDokumen — artikel, panduan, dan catatan terbaru.'
+  keywords = ['Blog', 'BantuDokumen', 'Panduan']
+  author = 'BantuDokumen'
+  DateFormat = '2 January 2006'
+  defaultTheme = 'auto'
+  disableThemeToggle = false
+
+  ShowReadingTime = true
+  ShowWordCount = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowRssButtonInSectionTermList = true
+  ShowToc = true
+  tocOpen = false
+  UseHugoToc = true
+
+  mainSections = ['posts']
+  images = ['/logo.png']
+
+  [params.label]
+    text = 'BantuDokumen Blog'
+    icon = 'images/logo.png'
+    iconHeight = 32
+
+  [params.assets]
+    favicon = '/favicon.ico'
+    favicon16x16 = '/favicon-16x16.png'
+    favicon32x32 = '/favicon-32x32.png'
+    apple_touch_icon = '/apple-touch-icon.png'
+    theme_color = '#eb5539'
+
+  [params.schema]
+    publisherType = 'Organization'
+    sameAs = ['https://bantudokumen.com/']
+
+  [params.cta]
+    title = 'Kelola Dokumen Lebih Praktis di BantuDokumen'
+    description = 'Kunjungi situs utama BantuDokumen untuk solusi dan panduan pengelolaan dokumen yang lebih cepat dan rapi.'
+    buttonText = 'Kunjungi BantuDokumen.com'
+    url = 'https://bantudokumen.com/'
+
+  [params.homeInfoParams]
+    Title = 'BantuDokumen Blog'
+    Content = 'Blog resmi [BantuDokumen.com](https://bantudokumen.com/) — berisi panduan, tips, dan informasi seputar pengelolaan dokumen.'
+
+  [[params.socialIcons]]
+    name = 'website'
+    title = 'BantuDokumen.com'
+    url = 'https://bantudokumen.com/'
+
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    location = 0
+    distance = 1000
+    threshold = 0.4
+    minMatchCharLength = 0
+    limit = 10
+    keys = ['title', 'permalink', 'summary', 'content']
+
+[[menu.main]]
+  identifier = 'archives'
+  name = 'Arsip'
+  url = '/archives/'
+  weight = 10
+
+[[menu.main]]
+  identifier = 'categories'
+  name = 'Kategori'
+  url = '/categories/'
+  weight = 20
+
+[[menu.main]]
+  identifier = 'tags'
+  name = 'Tag'
+  url = '/tags/'
+  weight = 30
+
+[[menu.main]]
+  identifier = 'search'
+  name = 'Cari'
+  url = '/search/'
+  weight = 40
+
+[[menu.main]]
+  identifier = 'main-site'
+  name = 'BantuDokumen.com'
+  url = 'https://bantudokumen.com/'
+  weight = 50

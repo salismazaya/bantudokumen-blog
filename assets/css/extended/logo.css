@@ -1,0 +1,9 @@
+.logo a {
+  gap: 0.45rem;
+}
+
+[data-theme="dark"] .logo a img {
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 6px;
+  padding: 2px;
+}
