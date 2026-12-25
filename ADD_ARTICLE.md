@@ -118,6 +118,8 @@ Blog ini berfungsi sebagai pendukung *content marketing*, otoritas topik, dan su
    - Selalu isi teks `alt` yang bermakna dan utamakan format ringan (`.webp` atau `.jpg` terkompresi).
 5. **Gaya Penulisan & Struktur Artikel**
    - Gunakan Bahasa Indonesia yang jelas, ringkas, dan praktis.
+   - **Gaya bahasa santai (agak gaul)**: sapa pembaca dengan "kamu", pakai kata sehari-hari (mis. "bikin", "nggak", "udah", "biar", "ribet"), dan hindari diksi kaku ala korporat atau template AI (mis. "simak panduan berikut", "praktis, efisien, dan profesional"). Tetap akurat dan jangan memaksakan slang pada istilah teknis atau nama tombol UI.
+   - **Dilarang memakai em dash (`—`)** dan hindari pola bahasa AI yang berlebihan.
    - Struktur yang disarankan:
      - **Pendahuluan singkat** (1–2 paragraf menjelaskan masalah dan apa yang akan didapat pembaca).
      - **Isi utama** dengan `## H2` dan `### H3`, langkah bernomor, bullet point, atau tabel bila memperjelas.
@@ -324,6 +326,7 @@ Sebelum melapor ke pengguna, pastikan semua poin berikut sudah terpenuhi:
 - [ ] Front matter lengkap sesuai `archetypes/posts.md` (`title`, `date` `+07:00`, `draft`, `description` 120–160 karakter, `summary`, `tags`, `categories`, `author`).
 - [ ] Jika menggunakan gambar: gambar pertama sudah diolah menjadi cover **`1200×630`** (koreksi EXIF + cari *angle* terbaik & verifikasi ulang via *vision*), disimpan dalam **Page Bundle**, dengan `cover.alt` terisi, `cover.relative: true`, `cover.hidden: false`, `cover.hiddenInList: false`, dan `cover.hiddenInSingle: false`.
 - [ ] Tidak ada `# H1` di body; sub-bagian memakai `## H2` dan `### H3`.
+- [ ] Gaya bahasa santai akrab ("kamu", kata sehari-hari), bukan bahasa kaku/template AI; istilah teknis dan nama tombol UI tetap ditulis apa adanya.
 - [ ] Tidak ada raw HTML; semua blok kode memiliki identifier bahasa.
 - [ ] Terdapat 1–3 tautan kontekstual *dofollow* alami menuju `https://bantudokumen.com/` (tanpa mengarang path URL dan tanpa `rel="nofollow"`), serta `cta.*` sudah sesuai.
 - [ ] Jika artikel berstatus `draft: false` (atau mengedit/menghapus artikel terbit), `static/llms.txt` sudah diperbarui agar selalu sinkron (tanpa mencantumkan artikel `draft: true`).
