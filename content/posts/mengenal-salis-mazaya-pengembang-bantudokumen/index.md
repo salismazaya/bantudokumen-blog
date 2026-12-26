@@ -26,10 +26,10 @@ cta:
   title: "Rapikan Format Dokumen & Skripsi Lebih Cepat di BantuDokumen"
   description: "Coba langsung aplikasi web karya Salis Mazaya untuk menyesuaikan margin, jenis huruf, hingga penomoran halaman sesuai pedoman kampus."
   buttonText: "Coba BantuDokumen.com"
-  url: "https://bantudokumen.com/"
+  url: "https://bantudokumen.com/?utm_source=bantudokumen-blog"
 ---
 
-Di balik hadirnya [BantuDokumen](https://bantudokumen.com/) sebagai solusi praktis untuk merapikan naskah akademik, ada peran seorang pengembang perangkat lunak asal Indonesia bernama **Salis Mazaya**. Artikel ini mengulas secara singkat latar belakang teknis, lahirnya BantuDokumen, berbagai proyek *open-source* yang pernah ia bangun, serta kanal resmi untuk terhubung dengannya.
+Di balik hadirnya [BantuDokumen](https://bantudokumen.com/?utm_source=bantudokumen-blog) sebagai solusi praktis untuk merapikan naskah akademik, ada peran seorang pengembang perangkat lunak asal Indonesia bernama **Salis Mazaya**. Artikel ini mengulas secara singkat latar belakang teknis, lahirnya BantuDokumen, berbagai proyek *open-source* yang pernah ia bangun, serta kanal resmi untuk terhubung dengannya.
 
 ## Profil Singkat Salis Mazaya
 
@@ -43,7 +43,7 @@ Dalam kesehariannya sebagai pengembang, ia bekerja dengan beragam bahasa pemrogr
 
 ## Lahirnya BantuDokumen untuk Mempermudah Format Naskah Kampus
 
-Salah satu karya utama Salis Mazaya di ranah produktivitas adalah [platform BantuDokumen untuk merapikan format naskah](https://bantudokumen.com/). Aplikasi web berkonsep *freemium* ini dibuat untuk menjawab persoalan klasik mahasiswa saat menyusun tugas akhir atau skripsi, yaitu menyesuaikan dokumen dengan aturan format penulisan kampus yang ketat.
+Salah satu karya utama Salis Mazaya di ranah produktivitas adalah [platform BantuDokumen untuk merapikan format naskah](https://bantudokumen.com/?utm_source=bantudokumen-blog). Aplikasi web berkonsep *freemium* ini dibuat untuk menjawab persoalan klasik mahasiswa saat menyusun tugas akhir atau skripsi, yaitu menyesuaikan dokumen dengan aturan format penulisan kampus yang ketat.
 
 Melalui alur kerja yang sederhana, pengguna dapat mengunggah dokumen Word (`.docx`) beserta pedoman kampus untuk membantu menyesuaikan:
 
@@ -79,4 +79,4 @@ Untuk mengikuti pembaruan proyek, eksperimen teknis, dan karya terbaru dari Sali
 
 ## Penutup
 
-Pengalaman Salis Mazaya di bidang *backend*, sistem utilitas, dan Web3 menjadi fondasi di balik pengembangan solusi praktis yang berfokus pada kebutuhan nyata pengguna. Jika Anda sedang menyelesaikan tugas akhir atau dokumen akademik dan ingin menghemat waktu penataan format, Anda dapat langsung mencoba [BantuDokumen.com](https://bantudokumen.com/).
+Pengalaman Salis Mazaya di bidang *backend*, sistem utilitas, dan Web3 menjadi fondasi di balik pengembangan solusi praktis yang berfokus pada kebutuhan nyata pengguna. Jika Anda sedang menyelesaikan tugas akhir atau dokumen akademik dan ingin menghemat waktu penataan format, Anda dapat langsung mencoba [BantuDokumen.com](https://bantudokumen.com/?utm_source=bantudokumen-blog).

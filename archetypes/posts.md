@@ -24,7 +24,7 @@ cta:
   title: ""
   description: ""
   buttonText: ""
-  url: "https://bantudokumen.com/"
+  url: "https://bantudokumen.com/?utm_source=bantudokumen-blog"
 ---
 
 Tulis isi artikel di sini.

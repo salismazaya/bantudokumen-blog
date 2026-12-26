@@ -11,7 +11,7 @@ Repositori ini adalah **BantuDokumen Blog** (`https://blog.bantudokumen.com/`), 
 
 ## Aturan Wajib Artikel (`content/posts/`)
 
-1. Ikuti panduan lengkap di [ADD_ARTICLE.md](./ADD_ARTICLE.md) (penamaan slug `kebab-case`, skema front matter sesuai `archetypes/posts.md`, Markdown murni tanpa `# H1` dan tanpa raw HTML, 1–3 backlink *dofollow* alami ke `https://bantudokumen.com/`, serta blok `cta`).
+1. Ikuti panduan lengkap di [ADD_ARTICLE.md](./ADD_ARTICLE.md) (penamaan slug `kebab-case`, skema front matter sesuai `archetypes/posts.md`, Markdown murni tanpa `# H1` dan tanpa raw HTML, 1–3 backlink *dofollow* alami ke `https://bantudokumen.com/?utm_source=bantudokumen-blog`, serta blok `cta`). Seluruh tautan klik menuju `https://bantudokumen.com/` menggunakan `?utm_source=bantudokumen-blog` (otomatis disisipkan oleh `layouts/_markup/render-link.html` dan `layouts/_partials/extend_post_content.html` melalui `layouts/_partials/with-utm.html`), sementara Schema.org `sameAs` dan `static/llms.txt` tetap memakai URL bersih tanpa UTM.
 2. **WAJIB Sinkronisasi `static/llms.txt` Setiap Mengelola Artikel**:
    Setiap kali AI Agent:
    - menambah artikel baru yang diterbitkan (`draft: false`),
