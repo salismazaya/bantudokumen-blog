@@ -97,7 +97,8 @@ Blog ini berfungsi sebagai pendukung *content marketing*, otoritas topik, dan su
    - Hindari mengulang *exact-match keyword* yang sama di setiap tautan atau setiap artikel.
 3. **Deep Linking Tanpa Mengarang URL**: Jika pengguna memberikan URL halaman layanan/fitur spesifik di `https://bantudokumen.com/...`, arahkan tautan kontekstual dan `cta.url` ke halaman tersebut. **DILARANG mengarang atau menebak path URL** di `bantudokumen.com` yang belum dipastikan ada — gunakan `https://bantudokumen.com/` sebagai fallback aman.
 4. **Atribut Link (Dofollow)**: Gunakan sintaks Markdown standar `[anchor text](https://bantudokumen.com/...)` agar menghasilkan tautan *dofollow* bersih tanpa `rel="nofollow"` atau `rel="sponsored"`.
-5. **Internal Linking**: Jika sudah ada artikel relevan lain di `content/posts/`, tambahkan **1–2 tautan internal** ke `/posts/<slug>/` untuk memperkuat *topical authority* blog.
+5. **Parameter UTM**: Seluruh tautan klik menuju `https://bantudokumen.com/` menggunakan `?utm_source=bantudokumen-blog`. Template `layouts/_markup/render-link.html` dan `layouts/_partials/extend_post_content.html` juga otomatis menyisipkan `utm_source=bantudokumen-blog` (melalui `layouts/_partials/with-utm.html`) apabila tautan belum memilikinya.
+6. **Internal Linking**: Jika sudah ada artikel relevan lain di `content/posts/`, tambahkan **1–2 tautan internal** ke `/posts/<slug>/` untuk memperkuat *topical authority* blog.
 
 ### Langkah 4 — Aturan Penulisan Konten Markdown
 
@@ -188,10 +189,10 @@ cta:
   title: ""
   description: ""
   buttonText: ""
-  url: "https://bantudokumen.com/"
+  url: "https://bantudokumen.com/?utm_source=bantudokumen-blog"
 ---
 
-Menemukan dokumen penting di tengah ratusan file sering memakan waktu jika tidak memiliki sistem pengarsipan yang konsisten. Berikut langkah praktis dari [BantuDokumen](https://bantudokumen.com/) untuk merapikan arsip digital Anda.
+Menemukan dokumen penting di tengah ratusan file sering memakan waktu jika tidak memiliki sistem pengarsipan yang konsisten. Berikut langkah praktis dari [BantuDokumen](https://bantudokumen.com/?utm_source=bantudokumen-blog) untuk merapikan arsip digital Anda.
 
 ## Susun Struktur Folder Utama
 
@@ -268,10 +269,10 @@ cta:
   title: "Butuh Pengelolaan Dokumen Lebih Cepat?"
   description: "Pelajari bagaimana BantuDokumen membantu merapikan alur kerja dokumen Anda."
   buttonText: "Buka BantuDokumen.com"
-  url: "https://bantudokumen.com/"
+  url: "https://bantudokumen.com/?utm_source=bantudokumen-blog"
 ---
 
-File PDF berukuran besar sering gagal diunggah ke formulir online atau melebihi batas lampiran email. Anda juga dapat memanfaatkan solusi dari [BantuDokumen.com](https://bantudokumen.com/) untuk membantu alur kerja dokumen sehari-hari.
+File PDF berukuran besar sering gagal diunggah ke formulir online atau melebihi batas lampiran email. Anda juga dapat memanfaatkan solusi dari [BantuDokumen.com](https://bantudokumen.com/?utm_source=bantudokumen-blog) untuk membantu alur kerja dokumen sehari-hari.
 
 ## Pilih Tingkat Kompresi yang Sesuai
 

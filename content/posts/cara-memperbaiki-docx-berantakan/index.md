@@ -26,10 +26,10 @@ cta:
   title: "Rapikan DOCX Tanpa Ribet di BantuDokumen"
   description: "Unggah file Word berantakan, unggah pedoman kampus, lalu minta asisten AI merapikan tata letaknya."
   buttonText: "Buka BantuDokumen.com"
-  url: "https://bantudokumen.com/"
+  url: "https://bantudokumen.com/?utm_source=bantudokumen-blog"
 ---
 
-Buka file Word, eh tampilannya acak-acakan: font ganti-ganti, spasi kegedean, margin miring-miring, judul bukan di tengah. Ngedit satu-satu bisa makan waktu berjam-jam, dan kadang malah makin berantakan. Di artikel ini kamu akan lihat cara membereskan DOCX seperti itu pakai asisten AI di [BantuDokumen](https://bantudokumen.com/), dari upload file sampai unduh PDF siap kumpul.
+Buka file Word, eh tampilannya acak-acakan: font ganti-ganti, spasi kegedean, margin miring-miring, judul bukan di tengah. Ngedit satu-satu bisa makan waktu berjam-jam, dan kadang malah makin berantakan. Di artikel ini kamu akan lihat cara membereskan DOCX seperti itu pakai asisten AI di [BantuDokumen](https://bantudokumen.com/?utm_source=bantudokumen-blog), dari upload file sampai unduh PDF siap kumpul.
 
 ![Logo BantuDokumen](logo-bantudokumen.png "Logo BantuDokumen")
 
@@ -59,7 +59,7 @@ Kira-kira seperti itulah tampilan yang bakal kamu perbaiki.
 
 ## 1. Masuk ke BantuDokumen
 
-Buka [BantuDokumen.com](https://bantudokumen.com/) lalu klik **Masuk** di kanan atas. Kalau belum punya akun, pilih tab **Buat akun** dulu. Langkah pendaftarannya sudah dibahas lengkap di artikel [Cara Buat Makalah dengan Cepat](/posts/cara-buat-makalah-dengan-cepat/).
+Buka [BantuDokumen.com](https://bantudokumen.com/?utm_source=bantudokumen-blog) lalu klik **Masuk** di kanan atas. Kalau belum punya akun, pilih tab **Buat akun** dulu. Langkah pendaftarannya sudah dibahas lengkap di artikel [Cara Buat Makalah dengan Cepat](/posts/cara-buat-makalah-dengan-cepat/).
 
 ## 2. Pilih Perbaiki Dokumen
 
@@ -129,4 +129,4 @@ Hasil tiap dokumen bisa beda tergantung isi file dan pedoman yang diunggah, jadi
 
 ## Penutup
 
-DOCX yang berantakan nggak harus diberesin manual sampai pegal. Alurnya di BantuDokumen singkat: pilih **Perbaiki Dokumen**, unggah file Word, tambahkan pedoman kampus kalau ada, kirim perintah ke asisten, lalu cek pratinjau dan unduh PDF atau DOCX. Kalau mau coba, buka [BantuDokumen.com](https://bantudokumen.com/) dan siapkan satu file Word yang mau dirapikan. Buat yang penasaran dengan orang di baliknya, ada juga artikel [Mengenal Salis Mazaya, Pengembang di Balik BantuDokumen](/posts/mengenal-salis-mazaya-pengembang-bantudokumen/).
+DOCX yang berantakan nggak harus diberesin manual sampai pegal. Alurnya di BantuDokumen singkat: pilih **Perbaiki Dokumen**, unggah file Word, tambahkan pedoman kampus kalau ada, kirim perintah ke asisten, lalu cek pratinjau dan unduh PDF atau DOCX. Kalau mau coba, buka [BantuDokumen.com](https://bantudokumen.com/?utm_source=bantudokumen-blog) dan siapkan satu file Word yang mau dirapikan. Buat yang penasaran dengan orang di baliknya, ada juga artikel [Mengenal Salis Mazaya, Pengembang di Balik BantuDokumen](/posts/mengenal-salis-mazaya-pengembang-bantudokumen/).

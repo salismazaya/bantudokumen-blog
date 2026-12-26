@@ -1,0 +1,22 @@
+{{- $raw := strings.TrimSpace (printf "%v" .) -}}
+{{- $result := $raw -}}
+{{- $utmSource := site.Params.utmSource | default "bantudokumen-blog" -}}
+{{- if and $raw $utmSource -}}
+  {{- $u := urls.Parse $raw -}}
+  {{- $scheme := lower $u.Scheme -}}
+  {{- $host := lower $u.Hostname -}}
+  {{- if and (or (eq $scheme "https") (eq $scheme "http")) (or (eq $host "bantudokumen.com") (eq $host "www.bantudokumen.com")) -}}
+    {{- if not ($u.Query.Has "utm_source") -}}
+      {{- $path := $u.Path | default "/" -}}
+      {{- $query := printf "utm_source=%s" (urlquery $utmSource) -}}
+      {{- if $u.RawQuery -}}
+        {{- $query = printf "%s&%s" $u.RawQuery $query -}}
+      {{- end -}}
+      {{- $result = printf "%s://%s%s?%s" $u.Scheme $u.Host $path $query -}}
+      {{- if $u.Fragment -}}
+        {{- $result = printf "%s#%s" $result $u.Fragment -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $result -}}

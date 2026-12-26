@@ -1,7 +1,7 @@
 locale = 'id-ID'
 defaultContentLanguage = 'id'
 title = 'BantuDokumen Blog'
-copyright = '© [BantuDokumen.com](https://bantudokumen.com/)'
+copyright = '© [BantuDokumen.com](https://bantudokumen.com/?utm_source=bantudokumen-blog)'
 enableRobotsTXT = true
 enableEmoji = true
 buildDrafts = false
@@ -43,6 +43,7 @@ buildExpired = false
   description = 'Blog resmi BantuDokumen — artikel, panduan, dan catatan terbaru.'
   keywords = ['Blog', 'BantuDokumen', 'Panduan']
   author = 'BantuDokumen'
+  utmSource = 'bantudokumen-blog'
   DateFormat = '2 January 2006'
   defaultTheme = 'auto'
   disableThemeToggle = false
@@ -81,16 +82,16 @@ buildExpired = false
     title = 'Kelola Dokumen Lebih Praktis di BantuDokumen'
     description = 'Kunjungi situs utama BantuDokumen untuk solusi dan panduan pengelolaan dokumen yang lebih cepat dan rapi.'
     buttonText = 'Kunjungi BantuDokumen.com'
-    url = 'https://bantudokumen.com/'
+    url = 'https://bantudokumen.com/?utm_source=bantudokumen-blog'
 
   [params.homeInfoParams]
     Title = 'BantuDokumen Blog'
-    Content = 'Blog resmi [BantuDokumen.com](https://bantudokumen.com/) — berisi panduan, tips, dan informasi seputar pengelolaan dokumen.'
+    Content = 'Blog resmi [BantuDokumen.com](https://bantudokumen.com/?utm_source=bantudokumen-blog) — berisi panduan, tips, dan informasi seputar pengelolaan dokumen.'
 
   [[params.socialIcons]]
     name = 'website'
     title = 'BantuDokumen.com'
-    url = 'https://bantudokumen.com/'
+    url = 'https://bantudokumen.com/?utm_source=bantudokumen-blog'
 
   [params.fuseOpts]
     isCaseSensitive = false
@@ -129,5 +130,5 @@ buildExpired = false
 [[menu.main]]
   identifier = 'main-site'
   name = 'BantuDokumen.com'
-  url = 'https://bantudokumen.com/'
+  url = 'https://bantudokumen.com/?utm_source=bantudokumen-blog'
   weight = 50

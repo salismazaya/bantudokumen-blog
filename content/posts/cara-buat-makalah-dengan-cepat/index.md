@@ -26,10 +26,10 @@ cta:
   title: "Buat Makalah Lebih Cepat di BantuDokumen"
   description: "Daftar gratis, unggah pedoman kampus, dan unduh PDF rapi tanpa mengatur margin satu per satu."
   buttonText: "Buka BantuDokumen.com"
-  url: "https://bantudokumen.com/"
+  url: "https://bantudokumen.com/?utm_source=bantudokumen-blog"
 ---
 
-Bikin makalah itu yang bikin pusing kadang bukan isinya, tapi formatnya. Margin geser, font ganti sendiri, nomor halaman acak-acakan. [BantuDokumen](https://bantudokumen.com/) ambil alih urusan itu, jadi kamu tinggal fokus nulis. Di bawah ini alurnya dari daftar akun sampai PDF siap dikumpulin.
+Bikin makalah itu yang bikin pusing kadang bukan isinya, tapi formatnya. Margin geser, font ganti sendiri, nomor halaman acak-acakan. [BantuDokumen](https://bantudokumen.com/?utm_source=bantudokumen-blog) ambil alih urusan itu, jadi kamu tinggal fokus nulis. Di bawah ini alurnya dari daftar akun sampai PDF siap dikumpulin.
 
 ## Sekilas BantuDokumen
 
@@ -43,7 +43,7 @@ BantuDokumen cuma bantu nyusun layout `.docx` biar sesuai pedoman: margin, font,
 
 ## 1. Bikin Akun Dulu
 
-Buka [situs BantuDokumen.com](https://bantudokumen.com/), klik **Masuk** di kanan atas, terus pilih tab **Buat akun**.
+Buka [situs BantuDokumen.com](https://bantudokumen.com/?utm_source=bantudokumen-blog), klik **Masuk** di kanan atas, terus pilih tab **Buat akun**.
 
 ![Formulir pendaftaran BantuDokumen](daftar-akun-bantudokumen.webp "Formulir Buat akun di BantuDokumen")
 
@@ -122,4 +122,4 @@ Butuh versi Word yang masih bisa diedit? Ada tombol **Unduh DOCX**.
 
 ## Penutup
 
-Alurnya simpel: bikin akun, bikin dokumen jenis Makalah, upload pedoman dan naskah, minta asisten rapiin format, terus unduh PDF. Semuanya jalan di browser. Kalau mau coba, buka [BantuDokumen.com](https://bantudokumen.com/) dan mulai dari akun gratis.
+Alurnya simpel: bikin akun, bikin dokumen jenis Makalah, upload pedoman dan naskah, minta asisten rapiin format, terus unduh PDF. Semuanya jalan di browser. Kalau mau coba, buka [BantuDokumen.com](https://bantudokumen.com/?utm_source=bantudokumen-blog) dan mulai dari akun gratis.
