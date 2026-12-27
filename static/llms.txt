@@ -16,6 +16,7 @@
 
 ## Artikel
 
+- [Cara Bikin Tabel di Word Nggak Kepotong Sampai Jadi PDF](https://blog.bantudokumen.com/posts/tabel-word-nggak-kepotong/): Langkah bikin baris judul tabel berulang tiap halaman, baris nggak pecah, lebar kolom masuk area teks, sampai ekspor PDF rapi di Word maupun LibreOffice.
 - [Cara Bikin Daftar Isi Otomatis di Word](https://blog.bantudokumen.com/posts/cara-bikin-daftar-isi-otomatis-word/): Langkah praktis bikin daftar isi otomatis di Word pakai style Heading, atur level dan titik-titik, update nomor halaman setelah revisi, sampai ekspor jadi PDF lewat Word maupun BantuDokumen.
 - [Cara Memperbaiki DOCX yang Berantakan](https://blog.bantudokumen.com/posts/cara-memperbaiki-docx-berantakan/): Panduan santai merapikan DOCX berantakan lewat fitur Perbaiki Dokumen di BantuDokumen, dari upload file Word dan pedoman kampus sampai unduh PDF rapi.
 - [Cara Buat Makalah dengan Cepat](https://blog.bantudokumen.com/posts/cara-buat-makalah-dengan-cepat/): Panduan santai bikin makalah di BantuDokumen, dari daftar akun, upload pedoman kampus, dan impor Word sampai PDF siap dicetak.
