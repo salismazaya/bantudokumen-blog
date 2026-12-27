@@ -16,6 +16,7 @@
 
 ## Artikel
 
+- [Cara Rapikan Daftar Pustaka di Word, Urut Abjad sampai Jadi PDF](https://blog.bantudokumen.com/posts/cara-rapikan-daftar-pustaka-word/): Langkah merapikan daftar pustaka di Word, mulai dari urut abjad, indentasi menggantung, cek sitasi dalam teks, ekspor PDF, sampai alur BantuDokumen.
 - [Cara Bikin Daftar Isi Otomatis di Word](https://blog.bantudokumen.com/posts/cara-bikin-daftar-isi-otomatis-word/): Langkah praktis bikin daftar isi otomatis di Word pakai style Heading, atur level dan titik-titik, update nomor halaman setelah revisi, sampai ekspor jadi PDF lewat Word maupun BantuDokumen.
 - [Cara Memperbaiki DOCX yang Berantakan](https://blog.bantudokumen.com/posts/cara-memperbaiki-docx-berantakan/): Panduan santai merapikan DOCX berantakan lewat fitur Perbaiki Dokumen di BantuDokumen, dari upload file Word dan pedoman kampus sampai unduh PDF rapi.
 - [Cara Buat Makalah dengan Cepat](https://blog.bantudokumen.com/posts/cara-buat-makalah-dengan-cepat/): Panduan santai bikin makalah di BantuDokumen, dari daftar akun, upload pedoman kampus, dan impor Word sampai PDF siap dicetak.
