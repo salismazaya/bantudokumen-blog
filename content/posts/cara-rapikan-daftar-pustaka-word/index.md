@@ -51,7 +51,9 @@ Daftar pustaka yang rapi dimulai dari catatan sumber yang lengkap. Setiap kali k
 
 Ini contoh daftar pustaka yang ditulis cepat-cepat tanpa dicek ulang. Ada yang judulnya huruf kapital semua, ada yang miring, tahunnya nggak seragam posisinya, dan semuanya rata kiri:
 
-![Contoh daftar pustaka yang masih berantakan di Word: urutan acak, ukuran huruf beda, ada yang ditebalkan dan miring tak beraturan](daftar-pustaka-berantakan.webp)
+Tampilannya di pengolah kata kurang lebih begini: urutan masih acak, satu entri kapital semua, satu lagi huruf kecil semua, ada yang ditebalkan, dan semuanya rata kiri tanpa indentasi menggantung:
+
+![Daftar pustaka yang masih berantakan di Word: urutan acak, ada entri kapital semua, ada yang ditebalkan, semuanya rata kiri](daftar-pustaka-berantakan.webp)
 
 Entri di atas sengaja dipakai sebagai contoh biar kelihatan bagian mana saja yang biasanya meleset. Kalau versimu mirip-mirip begini, bagian berikutnya bakal membereskan satu per satu.
 
@@ -103,7 +105,9 @@ Sejak APA edisi ketujuh, DOI ditulis dalam bentuk tautan lengkap, misalnya `http
 
 Setelah semua diatur, tampilan daftar pustakanya jadi seperti ini. Perhatikan baris kedua tiap entri yang masuk ke dalam, judulnya miring, dan urutannya sudah alfabetis:
 
-![Hasil daftar pustaka setelah dirapikan: urut abjad dari American Psychological Association sampai Creswell, judul miring, baris kedua menggantung, nomor halaman xi di bawah](daftar-pustaka-rapi.webp)
+Setelah diurutkan dan diberi indentasi menggantung, tampilan di pengolah katanya jadi seperti ini. Perhatikan baris kedua tiap entri yang masuk ke dalam dan judul buku atau jurnal yang miring:
+
+![Daftar pustaka setelah dirapikan di Word: urut abjad dari American Psychological Association sampai Creswell, judul miring, baris kedua menggantung](daftar-pustaka-rapi.webp)
 
 ## 5. Kalau Mau Lebih Cepat: Pakai Citations & Bibliography
 
@@ -128,6 +132,8 @@ Semua sumber yang pernah kamu masukin tersimpan di **Manage Sources**. Di situ a
 ## 6. Cek Kutipan dalam Teksnya
 
 Daftar pustaka cuma separuh urusan. Kutipan yang ada di dalam bab juga harus cocok dengan entri di daftar pustaka, baik nama penulis maupun tahunnya. Ini contoh halaman bab yang sudah memakai sitasi gaya APA:
+
+Ini contoh halaman bab di pengolah kata yang sudah memakai sitasi gaya APA:
 
 ![Halaman BAB II dengan sitasi dalam teks gaya APA, misalnya Creswell dan Creswell (2018) serta (Davis, 1989; Sugiyono, 2019)](kutipan-dalam-teks.webp)
 
