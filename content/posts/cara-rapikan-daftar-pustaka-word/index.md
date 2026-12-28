@@ -1,6 +1,6 @@
 ---
 title: 'Cara Rapikan Daftar Pustaka di Word, Urut Abjad sampai Jadi PDF'
-date: 2026-12-27T16:05:00+07:00
+date: 2026-12-28T21:25:00+07:00
 draft: false
 description: "Cara merapikan daftar pustaka di Word dari yang acak: urut abjad, indentasi menggantung, cek kutipan dalam teks, sampai ekspor PDF."
 summary: "Daftar pustaka acak, nama jurnal nggak miring, indentasi rata kiri semua? Ini langkah merapikannya di Word sampai file PDF siap dikumpulkan."
@@ -113,7 +113,10 @@ Setelah diurutkan dan diberi indentasi menggantung, tampilan di pengolah katanya
 
 Kalau malas mengatur satu per satu, Word sudah punya fitur daftar pustaka otomatis. Semua aturan di atas dikerjakan sendiri oleh Word, kamu cuma perlu memasukkan data sumbernya dengan benar.
 
-1. Buka tab **References**.
+1. Buka tab **References**. Di sana ada grup **Citations & Bibliography** berisi **Style**, **Insert Citation**, **Manage Sources**, dan **Bibliography**:
+
+![Tab References di ribbon dengan grup Citations & Bibliography: Style APA, Insert Citation, Manage Sources, dan Bibliography](tab-references.webp)
+
 2. Pilih **Style** yang sesuai, misalnya **APA Seventh Edition**.
 3. Klik **Insert Citation** > **Add New Source**.
 4. Di bagian **Type of Source**, pilih jenisnya: **Book**, **Journal Article**, **Web site**, dan lain-lain.
