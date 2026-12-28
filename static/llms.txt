@@ -16,6 +16,7 @@
 
 ## Artikel
 
+- [Cara Bikin Halaman Landscape di Word buat Tabel Lebar](https://blog.bantudokumen.com/posts/halaman-landscape-word-tabel-lebar/): Langkah memisah halaman tabel pakai section break, mengatur orientasi landscape cuma di bagian itu, menjaga nomor halaman tetap nyambung, sampai ekspor PDF.
 - [Cara Bikin Daftar Isi Otomatis di Word](https://blog.bantudokumen.com/posts/cara-bikin-daftar-isi-otomatis-word/): Langkah praktis bikin daftar isi otomatis di Word pakai style Heading, atur level dan titik-titik, update nomor halaman setelah revisi, sampai ekspor jadi PDF lewat Word maupun BantuDokumen.
 - [Cara Memperbaiki DOCX yang Berantakan](https://blog.bantudokumen.com/posts/cara-memperbaiki-docx-berantakan/): Panduan santai merapikan DOCX berantakan lewat fitur Perbaiki Dokumen di BantuDokumen, dari upload file Word dan pedoman kampus sampai unduh PDF rapi.
 - [Cara Buat Makalah dengan Cepat](https://blog.bantudokumen.com/posts/cara-buat-makalah-dengan-cepat/): Panduan santai bikin makalah di BantuDokumen, dari daftar akun, upload pedoman kampus, dan impor Word sampai PDF siap dicetak.
