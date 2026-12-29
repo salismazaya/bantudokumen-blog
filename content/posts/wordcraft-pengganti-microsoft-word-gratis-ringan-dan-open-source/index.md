@@ -88,15 +88,31 @@ Tab **Design** bawa theme dan style set, jadi kamu bisa ubah tampilan seluruh do
 
 ![Tab Design dengan theme dan style set](tab-design.webp "Tab Design: theme, style set, watermark, page color, dan page borders")
 
-## Ringan dan Jalan di Mana Aja
+## Ringan dan Bisa Dipakai di Banyak Perangkat
 
 WordCraft ditulis pure Rust tanpa Electron, jadi nggak memakan ratusan MB RAM kayak kebanyakan aplikasi berbasis web. Layout paragrafnya di-cache, dokumen 188 halaman bisa di-layout ulang sekitar 1 milidetik pas kamu ngetik.
 
-Sistem operasi yang didukung: Windows, macOS, Linux, dan BSD. Ada juga versi web yang jalan di browser lewat WebAssembly. Semuanya dari satu basis kode Rust yang sama.
+### Native di Linux
+
+Di desktop, WordCraft tersedia native untuk Windows, macOS, Linux, dan FreeBSD. Di Linux, ini bukan sekadar aplikasi yang dibungkus Electron. Kamu bisa memilih AppImage, Flatpak, paket `.deb` atau `.rpm`, serta tarball, dengan build untuk arsitektur yang tersedia.
+
+### Jalan lewat Browser
+
+WordCraft juga menyediakan build web berbasis WebAssembly. Versi ini bisa di-host sendiri dan dijalankan lewat browser tanpa install aplikasi desktop. Dokumen tetap kamu kelola sendiri, bukan otomatis disimpan ke cloud seperti layanan pengolah kata berbasis akun.
+
+### Android Masih Eksperimental
+
+Android belum tercantum sebagai platform rilis resmi di situs ArtCraft. Ada [pull request untuk Android app shell](https://github.com/storytold/wordcraft/pull/4135) yang saat artikel ini ditulis masih terbuka, serta port komunitas di repository terpisah, [wordcraft-android](https://github.com/bearcraft-studios/wordcraft-android), yang memakai UI Kotlin di atas engine Rust. Jadi, Android sebaiknya dianggap sebagai proyek eksperimen, bukan aplikasi produksi yang sudah dijamin stabil.
 
 ![Menu File WordCraft dengan template dan dokumen terbaru](menu-file.webp "Menu File: dokumen baru dari template, dokumen terbaru, sampai Export")
 
 Oh iya, ada dark mode juga buat yang suka ngerjain tugas malem-malem.
+
+## Pengalaman Saya Memakai WordCraft di Linux
+
+Saya pakai WordCraft sebagai alternatif Microsoft Word di Linux. Microsoft Word tidak tersedia sebagai aplikasi native untuk Linux, dan aplikasi pengolah kata lain yang saya coba punya menu serta shortcut yang kurang familiar.
+
+Di WordCraft, ribbon, tab, dan shortcut-nya terasa dekat dengan workflow Word, jadi saya bisa langsung membuka file `.docx` dan melanjutkan dokumen tanpa banyak penyesuaian.
 
 ## Gratis dan Privat
 
