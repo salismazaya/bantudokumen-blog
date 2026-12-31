@@ -98,6 +98,14 @@ Di desktop, WordCraft tersedia native untuk Windows, macOS, Linux, dan FreeBSD. 
 
 WordCraft juga menyediakan build web berbasis WebAssembly. Versi ini bisa di-host sendiri dan dijalankan lewat browser tanpa install aplikasi desktop. Dokumen tetap lu kelola sendiri, bukan otomatis disimpan ke cloud seperti layanan pengolah kata berbasis akun.
 
+### WordCraft dan Asisten AI di BantuDokumen
+
+[BantuDokumen](https://bantudokumen.com/?utm_source=bantudokumen-blog) memakai WordCraft sebagai editor online. Jadi, lu bisa minta asisten AI bantu merapikan tata letak dokumen, misalnya menyesuaikan margin, font, dan spasi dengan pedoman kampus.
+
+![Tombol Buka WordCraft di workspace BantuDokumen, di samping panel asisten naskah dan pratinjau dokumen](buka-wordcraft.webp "Buka WordCraft dari workspace BantuDokumen")
+
+Setelah AI selesai, klik **Buka WordCraft** di workspace buat memeriksa dan mengedit dokumen secara manual lewat browser. Mau memperbaiki kalimat atau menyempurnakan bagian yang masih kurang? Lu bisa langsung mengerjakannya sendiri. AI bantu urusan tata letak, sementara isi dan keputusan akhir tetap di tangan lu. Cek lagi hasilnya sebelum diunduh atau dikumpulkan.
+
 ### Android Masih Eksperimental
 
 Android belum tercantum sebagai platform rilis resmi di situs ArtCraft. Ada [pull request untuk Android app shell](https://github.com/storytold/wordcraft/pull/4135) yang saat artikel ini ditulis masih terbuka, serta port komunitas di repository terpisah, [wordcraft-android](https://github.com/bearcraft-studios/wordcraft-android), yang memakai UI Kotlin di atas engine Rust. Jadi, Android sebaiknya dianggap sebagai proyek eksperimen, bukan aplikasi produksi yang sudah dijamin stabil.
