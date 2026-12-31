@@ -15,7 +15,7 @@ ShowPostNavLinks: true
 canonicalURL: ""
 cover:
   image: "cover.jpg"
-  alt: "Tampilan WordCraft mode gelap dengan ribbon dan dokumen laporan"
+  alt: "Tampilan WordCraft mode gelap dengan topbar dan dokumen laporan"
   caption: "WordCraft dalam mode gelap, dengan dokumen laporan terbuka"
   relative: true
   hidden: false
@@ -29,17 +29,19 @@ cta:
   url: "https://bantudokumen.com/?utm_source=bantudokumen-blog"
 ---
 
-Buat kamu yang sering bikin makalah, laporan, atau skripsi, pasti udah terbiasa sama Microsoft Word. Tapi lisensinya nggak murah, dan nggak semua orang bisa atau mau bayar. Kabar baiknya, sekarang ada alternatif yang gratis, tampilannya familiar, dan kodenya terbuka: **WordCraft**.
+Buat lu yang sering bikin makalah, laporan, atau skripsi, pasti terbiasa sama Microsoft Word. Tapi lisensinya nggak murah, dan nggak semua orang bisa atau mau bayar. Sebagai pengguna Linux, lisensi bukan masalah bagi admin (karena bisa ngebajak wkwkwkwk), yang jadi masalah Microsoft Word tidak tersedia di Linux.
 
-WordCraft adalah word processor open-source yang dikembangkan tim ArtCraft, ditulis penuh pakai bahasa Rust. Proyeknya clean-room, artinya dibangun dari spesifikasi publik tanpa nyolong kode Microsoft. Lisensinya MIT atau Apache-2.0, jadi bebas dipakai buat apa aja, termasuk pekerjaan.
+Ada sih alternatif kaya LibreOffice dan kawan-kawannya, tapi secara tampilan itu beda banget dibanding Word. Kabar baiknya, sekarang ada alternatif yang gratis, tampilannya familiar, dan kodenya terbuka: **WordCraft**.
+
+WordCraft adalah word processor _open-source_ yang dikembangkan tim ArtCraft, ditulis penuh pakai bahasa Rust. Proyeknya clean-room, artinya dibangun dari spesifikasi publik tanpa nyolong kode Microsoft. Lisensinya MIT atau Apache-2.0, jadi bebas dipakai buat apa aja, termasuk pekerjaan.
 
 ## Tampilannya Mirip Word, Jadi Nggak Perlu Belajar Ulang
 
-Hal pertama yang kamu perhatiin pas buka WordCraft: ribbon-nya. Ada tab File, Home, Insert, Draw, Design, Layout, References, Mailings, Review, dan seterusnya. Strukturnya sama seperti Word, jadi kamu tinggal pindah kursi tanpa perlu cari-cari tombol.
+Hal pertama yang lu perhatiin pas buka WordCraft: _topbar_-nya. Ada tab File, Home, Insert, Draw, Design, Layout, References, Mailings, Review, dan seterusnya. Strukturnya sama seperti Word, jadi lu bisa adaptasi dengan mudah.
 
-![Tampilan utama WordCraft dengan ribbon dan dokumen laporan](tampilan-utama.webp "Ribbon Home di WordCraft, mirip dengan yang ada di Word")
+![Tampilan utama WordCraft dengan topbar dan dokumen laporan](tampilan-utama.webp "Topbar Home di WordCraft, mirip dengan yang ada di Word")
 
-Shortcut-nya juga nggak berubah. Ctrl+B untuk bold, Enter nerusin list, Tab mundur level list, F4 ngulang aksi terakhir, F7 cek ejaan. Styles gallery-nya live preview, jadi kamu bisa lihat hasil style sebelum klik.
+Shortcut-nya juga nggak berubah. Ctrl+B untuk bold, Enter nerusin list, Tab mundur level list, F4 ngulang aksi terakhir, F7 cek ejaan. Styles gallery-nya live preview, jadi lu bisa lihat hasil style sebelum klik.
 
 ## Fitur yang Udah Jalan
 
@@ -58,7 +60,7 @@ Buat aplikasi yang masih relatif muda, daftar fiturnya nggak main-main:
 
 ## Daftar Isi dan Sitasi Otomatis
 
-Buat kamu yang lagi ngerjain skripsi, ini bagian paling menarik. Di tab **References** ada tombol **Table of Contents** yang bikin daftar isi otomatis dari heading dokumen kamu, lengkap dengan titik-titik penghubung dan nomor halaman yang ke-update sendiri.
+Buat lu yang lagi ngerjain skripsi, ini bagian paling menarik. Di tab **References** ada tombol **Table of Contents** yang bikin daftar isi otomatis dari heading dokumen lu, lengkap dengan titik-titik penghubung dan nomor halaman yang ke-update sendiri.
 
 ![Daftar isi otomatis terbentuk di WordCraft](insert-daftar-isi.webp "Daftar isi otomatis dari heading BAB dan sub-bab, lengkap dengan nomor halaman")
 
@@ -66,7 +68,7 @@ Ada juga footnote, endnote, sitasi dengan format **APA, MLA, Chicago, dan IEEE**
 
 ## Track Changes Buat Revisi Bareng
 
-Naskah skripsi biasanya lewat banyak tangan: kamu, dosen pembimbing, kadang teman. Fitur **Track Changes** di WordCraft merekam setiap perubahan dengan warna berbeda, jadi kelihatan jelas siapa nambah apa. Tinggal Accept atau Reject per perubahan, atau sekaligus.
+Naskah skripsi biasanya lewat banyak tangan: lu, dosen pembimbing, kadang teman. Fitur **Track Changes** di WordCraft merekam setiap perubahan dengan warna berbeda, jadi kelihatan jelas siapa nambah apa. Tinggal Accept atau Reject per perubahan, atau sekaligus.
 
 ![Track Changes merekam revisi dengan warna berbeda](track-changes.webp "Kalimat revisi direkam Track Changes dan tampil dengan warna berbeda")
 
@@ -78,27 +80,23 @@ Tab **Mailings** bawa fitur mail merge dari file CSV. Cocok buat bikin surat und
 
 ## Bisa Buka dan Simpan File Word
 
-Ini poin pentingnya: WordCraft membaca dan menulis file `.docx` (OOXML), jadi dokumen Word kamu nggak perlu dikonversi. Dia juga bisa:
+Ini poin pentingnya: WordCraft membaca dan menulis file `.docx`, jadi dokumen Word lu nggak perlu dikonversi. Beda sama LibreOffice yang format file-nya `.odt` meskipun `.docx` juga bisa jalan sih tapi hasil _render_-nya agak beda sama di Word.
 
-- Buka file legacy `.doc` (Word 97-2003)
-- Simpan atau buka `.odt`, `.rtf`, `.html`, `.md`, `.tex` (LaTeX), dan `.txt`
-- Export ke PDF dengan teks yang bener-bener bisa diseleksi, lengkap dengan link dan bookmark
-
-Tab **Design** bawa theme dan style set, jadi kamu bisa ubah tampilan seluruh dokumen dalam sekali klik. Ada juga watermark, page color, dan page borders.
+Tab **Design** bawa theme dan style set, jadi lu bisa ubah tampilan seluruh dokumen dalam sekali klik. Ada juga watermark, page color, dan page borders.
 
 ![Tab Design dengan theme dan style set](tab-design.webp "Tab Design: theme, style set, watermark, page color, dan page borders")
 
 ## Ringan dan Bisa Dipakai di Banyak Perangkat
 
-WordCraft ditulis pure Rust tanpa Electron, jadi nggak memakan ratusan MB RAM kayak kebanyakan aplikasi berbasis web. Layout paragrafnya di-cache, dokumen 188 halaman bisa di-layout ulang sekitar 1 milidetik pas kamu ngetik.
+WordCraft ditulis pure Rust tanpa Electron, jadi nggak memakan ratusan MB RAM kayak kebanyakan aplikasi berbasis web. Layout paragrafnya di-cache, dokumen 188 halaman bisa di-layout ulang sekitar 1 milidetik pas lu ngetik.
 
 ### Native di Linux
 
-Di desktop, WordCraft tersedia native untuk Windows, macOS, Linux, dan FreeBSD. Di Linux, ini bukan sekadar aplikasi yang dibungkus Electron. Kamu bisa memilih AppImage, Flatpak, paket `.deb` atau `.rpm`, serta tarball, dengan build untuk arsitektur yang tersedia.
+Di desktop, WordCraft tersedia native untuk Windows, macOS, Linux, dan FreeBSD. Di Linux, ini bukan sekadar aplikasi yang dibungkus Electron. lu bisa memilih AppImage, Flatpak, paket `.deb` atau `.rpm`, serta tarball, dengan build untuk arsitektur yang tersedia.
 
 ### Jalan lewat Browser
 
-WordCraft juga menyediakan build web berbasis WebAssembly. Versi ini bisa di-host sendiri dan dijalankan lewat browser tanpa install aplikasi desktop. Dokumen tetap kamu kelola sendiri, bukan otomatis disimpan ke cloud seperti layanan pengolah kata berbasis akun.
+WordCraft juga menyediakan build web berbasis WebAssembly. Versi ini bisa di-host sendiri dan dijalankan lewat browser tanpa install aplikasi desktop. Dokumen tetap lu kelola sendiri, bukan otomatis disimpan ke cloud seperti layanan pengolah kata berbasis akun.
 
 ### Android Masih Eksperimental
 
@@ -112,11 +110,11 @@ Oh iya, ada dark mode juga buat yang suka ngerjain tugas malem-malem.
 
 Saya pakai WordCraft sebagai alternatif Microsoft Word di Linux. Microsoft Word tidak tersedia sebagai aplikasi native untuk Linux, dan aplikasi pengolah kata lain yang saya coba punya menu serta shortcut yang kurang familiar.
 
-Di WordCraft, ribbon, tab, dan shortcut-nya terasa dekat dengan workflow Word, jadi saya bisa langsung membuka file `.docx` dan melanjutkan dokumen tanpa banyak penyesuaian.
+Di WordCraft, topbar, tab, dan shortcut-nya terasa dekat dengan workflow Word, jadi saya bisa langsung membuka file `.docx` dan melanjutkan dokumen tanpa banyak penyesuaian.
 
 ## Gratis dan Privat
 
-Semua fitur, termasuk spelling dan grammar check, jalan offline. Dokumen kamu nggak dikirim ke mana-mana. Nggak ada langganan, nggak ada akun, nggak ada iklan.
+Semua fitur, termasuk spelling dan grammar check, jalan offline. Dokumen lu nggak dikirim ke mana-mana. Nggak ada langganan, nggak ada akun, nggak ada iklan.
 
 ## Cara Download dan Install
 
@@ -129,14 +127,14 @@ Semua installer ada di halaman [releases GitHub WordCraft](https://github.com/st
 
 Kalo mau build dari source, clone repo-nya dan jalankan `cargo run --release -p wordcraft`.
 
-## Kapan WordCraft Cocok Buat Kamu?
+## Kapan WordCraft Cocok Buat lu?
 
-WordCraft pas buat kamu yang mau ngolah dokumen tanpa biaya lisensi, nggak mau bergantung koneksi internet, dan senang software open-source. Untuk dokumen akademik standar (makalah, laporan, skripsi dengan heading, daftar isi, sitasi), fiturnya udah cukup.
+WordCraft pas buat lu yang mau ngolah dokumen tanpa biaya lisensi, nggak mau bergantung koneksi internet, dan senang software open-source. Untuk dokumen akademik standar (makalah, laporan, skripsi dengan heading, daftar isi, sitasi), fiturnya udah cukup.
 
-Tetap ada catatan: aplikasi ini masih berkembang, jadi ada saja fitur Word yang belum 100% setara. Roadmap-nya terbuka di repo GitHub, dan jujur saja, mereka nggak sok klaim paritas penuh. Buat kebutuhan harian sih udah lebih dari cukup.
+Tetap ada catatan: aplikasi ini masih berkembang, jadi ada saja fitur Word yang belum 100% setara.
 
-Dan kalo kamu butuh bantuan merapikan format naskah sesuai pedoman kampus, mulai dari margin, font, spasi, sampai penomoran halaman, kamu juga bisa coba [BantuDokumen](https://bantudokumen.com/?utm_source=bantudokumen-blog). Kombinasi keduanya oke: WordCraft buat nulis dan ngedit, BantuDokumen buat memastikan formatnya sesuai standar kampus sebelum dicetak.
+Dan kalo lu butuh bantuan merapikan format naskah sesuai pedoman kampus, mulai dari margin, font, spasi, sampai penomoran halaman, lu juga bisa coba [BantuDokumen](https://bantudokumen.com/?utm_source=bantudokumen-blog). Kombinasi keduanya oke: WordCraft buat nulis dan ngedit, BantuDokumen buat memastikan formatnya sesuai standar kampus sebelum dicetak.
 
 ## Penutup
 
-WordCraft membuktikan kalau pengganti Word yang gratis dan open-source itu bisa terasa familiar dan cepat. Nggak perlu migrasi paksa, cukup install, buka file `.docx` kamu, dan lanjut kerja. Buat mahasiswa dan siapa pun yang sering main dokumen, ini layak banget dicoba.
+WordCraft membuktikan kalau pengganti Word yang gratis dan open-source itu bisa terasa familiar dan cepat. Nggak perlu migrasi paksa, cukup install, buka file `.docx` lu, dan lanjut kerja. Buat mahasiswa dan siapa pun yang sering main dokumen, ini layak banget dicoba.
