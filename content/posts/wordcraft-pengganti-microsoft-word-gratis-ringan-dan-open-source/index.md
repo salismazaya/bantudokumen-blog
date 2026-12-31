@@ -1,6 +1,6 @@
 ---
 title: 'WordCraft: Pengganti Microsoft Word yang Gratis, Ringan, dan Open-Source'
-date: 2026-12-28T23:20:00+07:00
+date: 2026-12-31T14:28:00+07:00
 draft: false
 description: "Kenalan sama WordCraft, word processor gratis dan open-source buatan Rust yang bisa buka file Word, bikin daftar isi, sampai mail merge tanpa bayar lisensi."
 summary: "WordCraft adalah word processor gratis dan open-source yang tampilannya mirip Word, bisa buka dan simpan file .docx, dan jalan di Windows, macOS, Linux, sampai browser."
