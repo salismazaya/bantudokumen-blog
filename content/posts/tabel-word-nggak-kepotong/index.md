@@ -176,11 +176,14 @@ Ngedit satu-satu di Word nggak masalah kalo dokumennya cuma satu dan tabelnya se
 2. Di halaman **Dokumen Saya**, klik **Dokumen baru**. Isi judul, pilih jenis dokumen, unggah DOCX lu, dan unggah pedoman kampus dalam bentuk PDF.
 3. Di workspace, tulis perintah spesifik ke **Asisten naskah**, misalnya: "Rapikan tabel di BAB III, baris judul diulang tiap halaman, lebar kolom disesuaikan area teks."
 4. Klik **Perbarui PDF** untuk lihat hasilnya di panel **Pratinjau dokumen**.
-5. Kalo udah pas, klik **Unduh PDF**.
+5. Kalo masih ada sel tabel yang mau diubah manual, klik **Buka WordCraft**. Dokumennya kebuka di editor online, lalu lu bisa langsung mengetik, ganti isi sel, atau atur lebar kolom sendiri.
+6. Kalo udah pas, klik **Unduh PDF**.
 
 ![Halaman login BantuDokumen](login-bantudokumen.webp "Halaman login BantuDokumen")
 
 ![Perintah tabel dikirim ke asisten naskah dan pratinjau PDF tampil di panel kanan](workspace-bantudokumen.webp "Workspace dengan Asisten naskah dan pratinjau dokumen")
+
+![Tabel di BAB III terbuka di editor online WordCraft untuk diedit manual](wordcraft-edit-tabel.webp "Tabel dibuka di WordCraft, siap diedit manual sebelum diunduh")
 
 ![Tombol Unduh PDF di bagian kanan atas workspace](unduh-pdf-bantudokumen.webp "Setelah asisten selesai, muncul notifikasi dokumen PDF berhasil diekspor")
 
