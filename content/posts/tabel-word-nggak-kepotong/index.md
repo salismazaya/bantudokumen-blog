@@ -1,6 +1,6 @@
 ---
 title: 'Cara Bikin Tabel di Word Nggak Kepotong Sampai Jadi PDF'
-date: 2026-12-28T05:20:00+07:00
+date: 2027-01-01T11:55:00+07:00
 draft: false
 description: "Tabel di Word kepotong ke halaman berikutnya dan baris judulnya hilang? Ini cara bikin header berulang, baris nggak pecah, lalu ekspor PDF rapi."
 summary: "Tabel panjang di Word suka kepotong tanpa baris judul di halaman berikutnya. Ini langkah benerinnya, dari Table Properties sampai ekspor PDF dan cek hasilnya."
@@ -63,17 +63,15 @@ Coba lihat bagian atas halaman. Nggak ada tulisan No, Kelas, Jumlah responden, W
 
 Mulai dari pengaturan baris, karena ini yang bikin baris kosong di atas.
 
-Di Word: klik di dalam tabel, masuk ke tab **Layout** (di bawah Table Tools), klik **Properties**. Di dialog yang muncul pilih tab **Row**, lalu hapus centang **Allow row to break across pages**. Kalo mau semua baris kena, blok dulu seluruh baris (atau klik ikon tabel di pojok kiri atas) sebelum buka Properties, lalu pensil centangnya sekali jalan.
+Klik di dalam tabel, masuk ke tab **Layout** (di bawah Table Tools), klik **Properties**. Di dialog yang muncul pilih tab **Row**, lalu hapus centang **Allow row to break across pages**. Kalo mau semua baris kena, blok dulu seluruh baris (atau klik ikon tabel di pojok kiri atas) sebelum buka Properties, lalu hapus centangnya sekali jalan.
 
-Di LibreOffice Writer: klik di dalam tabel, buka **Table Properties** (Alt+Enter), pilih tab **Text Flow**, di bagian Breaking across pages hapus centang **Allow row to break across pages**.
+![Tabel dibuka di Word, baris judul diblok dan tab Table Layout muncul di ribbon](wordcraft-pilih-baris-tabel.webp "Blok dulu baris yang mau diatur sebelum buka Properties")
 
 Setelah ini, baris yang nggak cukup di sisa halaman bakal pindah utuh ke halaman berikutnya, bukan kebelah.
 
 ## Langkah 2: Ulang Baris Judul di Setiap Halaman
 
-Word: blok baris pertama tabel, masuk tab **Layout**, klik tombol **Repeat Header Rows**. Kalo tombolnya nggak kelihatan, klik kanan di baris judul, pilih **Table Properties**, tab **Row**, centang **Repeat as header row at top of each page**.
-
-Di LibreOffice: **Table Properties**, tab **Text Flow**, centang **Repeat heading**, lalu isi **The first** dengan `1` baris. Kalo baris judulnya dua, ganti angka itu jadi 2.
+Blok baris pertama tabel, masuk tab **Layout**, klik tombol **Repeat Header Rows**. Kalo tombolnya nggak kelihatan, klik kanan di baris judul, pilih **Table Properties**, tab **Row**, centang **Repeat as header row at top of each page**.
 
 Kadang centangannya udah aktif tapi header tetap nggak muncul di halaman berikutnya. Yang saya cek biasanya:
 
@@ -81,6 +79,8 @@ Kadang centangannya udah aktif tapi header tetap nggak muncul di halaman berikut
 2. Tabelnya nggak dibungkus tabel lain, dan nggak berada di dalam text box atau frame.
 3. Di Word, Repeat Header Rows bakal abu-abu kalo barisnya belum diblok. Klik dulu di baris judul, blok penuh satu baris, baru klik.
 4. Ada section break tepat setelah tabel dalam mode kolom berbeda, ini sering bikin header nggak ikut.
+
+![Halaman dua di Word: baris judul No, Kelas, Jumlah responden, Waktu pengisian ikut berulang di atas tabel](wordcraft-header-berulang.webp "Setelah Repeat Header Rows aktif, baris judul ikut ke halaman dua dan baris terakhir sebelumnya utuh")
 
 ![Halaman satu setelah pengaturan diubah, tabel tetap rapi](tabel-sesudah-halaman-1.webp "Halaman satu setelah pengaturan diperbaiki")
 
@@ -104,6 +104,8 @@ Judul tabel biasanya diketik di paragraf tepat sebelum tabel, dan judul sub-bab 
 
 Blok paragraf judul sub-bab, buka **Paragraph** > tab **Line and Page Breaks**, centang **Keep with next** dan **Keep lines together**. Lakukan hal yang sama untuk caption tabel. Cara paling rapi: simpan pengaturan itu di style (misal style Heading 2 atau style Caption), lalu klik kanan style-nya > **Modify** > **Format** > **Paragraph**.
 
+![Dialog Paragraph di Word dengan tab Line and Page Breaks terbuka](wordcraft-dialog-paragraph.webp "Tab Line and Page Breaks di dialog Paragraph, tempat Keep with next dan Keep lines together berada")
+
 ## Langkah 5: Ekspor ke PDF di Word
 
 Setelah tabelnya aman, baru ekspor. Urutannya gini:
@@ -123,39 +125,7 @@ Satu hal yang sering ketuker: **Microsoft Print to PDF** di dialog Print. Itu ny
 
 Kalo dokumen lu masih ada Track Changes dan komentar, matikan dulu di tab **Review** dan pilih **Accept** > **Accept All Changes**. Kalo ekspor dalam kondisi masih ada markup, pastikan **Publish what** bukan **Document showing markup**.
 
-## Langkah 6: Ekspor dari LibreOffice Kalo Nggak Punya Word
-
-LibreOffice Writer punya dialog sendiri yang lebih detail:
-
-1. **File** > **Export As**, pilih tipe **PDF**.
-2. Di dialog **Export as PDF**, tab **General**, centang **Export bookmarks** dan **Tagged PDF**.
-3. Tab **Image**: centang **Reduce image resolution** lalu isi 300 DPI. Jangan pakai 96 DPI kalo naskahnya mau dicetak.
-4. Tab **Fonts**: pilih **Embed fonts in the document**. Di situ kelihatan daftar font yang bakal ikut dibawa.
-5. Klik **Export**.
-
-Buat kerjaan berulang, versi command line-nya lebih cepat:
-
-```bash
-soffice --headless --convert-to pdf --outdir hasil tabel.docx
-```
-
-Kalo mau yakin font-nya benar-benar ikut, cek pakai `pdffonts`:
-
-```bash
-pdffonts hasil/tabel.pdf
-```
-
-```text
-name                     type       encoding   emb sub uni object ID
------------------------  ---------  ---------  --- --- --- ---------
-BAAAAA+Calibri-Bold      TrueType   WinAnsi    yes yes yes    461  0
-CAAAAA+Georgia           TrueType   WinAnsi    yes yes yes    466  0
-DAAAAA+Georgia-Bold      TrueType   WinAnsi    yes yes yes    471  0
-```
-
-Kolom `emb` isinya `yes` semua, artinya font diselipkan ke dalam PDF. Kalo ada tulisan `no`, berarti PDF cuma nitip nama font dan komputer pembaca yang urus penggantinya, di situlah layout mulai geser.
-
-## Langkah 7: Cek PDF Sebelum Dikumpulkan
+## Langkah 6: Cek PDF Sebelum Dikumpulkan
 
 Preview di Word belum tentu sama dengan hasil akhir, jadi buka file PDF-nya di penampil lain (Chrome atau Edge punya viewer PDF sendiri):
 
@@ -163,6 +133,10 @@ Preview di Word belum tentu sama dengan hasil akhir, jadi buka file PDF-nya di p
 - Tekan Ctrl+F, cari kata terakhir yang lu tulis. Kalo ketemu, berarti halamannya nggak terpotong.
 - Cek panel outline atau bookmark. BAB III harusnya muncul kalo tadi lu centang Create bookmarks using Headings.
 - Buka sekilas di HP. Layar HP lebih sempit, kolom yang mepet jadi ketahuan.
+
+### Cek Font Ikut Kebawa
+
+Pindahin dokumen ke komputer lain, font yang nggak ikut kebawa itu penyebab layout geser. Cara paling simpel: buka PDF-nya di komputer atau HP yang nggak punya font Georgia, lalu bandingkan sama tampilan di Word. Kalo layoutnya sama persis, font-nya udah kebawa.
 
 ![Halaman dua file PDF hasil ekspor dengan baris judul lengkap](pdf-hasil-akhir.webp "Hasil akhir: halaman dua PDF, baris judul ikut dan nggak ada sel kosong")
 
